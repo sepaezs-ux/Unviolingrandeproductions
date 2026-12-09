@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un violín grande · Sebastián Páez — Fotografía y video en Bogotá</title>
+<meta name="description" content="Sebastián Páez: fotografía, video y dirección de arte en Bogotá, para músicos y marcas. Un violín grande Productions.">
+<meta name="theme-color" content="#F4F0EA">
+<link rel="icon" href="brand/simbolo-pequeno-color.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Un violín grande">
+<meta property="og:title" content="Un violín grande · Sebastián Páez">
+<meta property="og:description" content="Fotografía, video y dirección de arte en Bogotá, para músicos y marcas.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<!--
+  TIPOGRAFÍA
+  Vista previa: fuentes gratuitas parecidas (Marcellus, Cormorant Garamond, Helvetica Neue del sistema).
+  En el dominio propio: pegar aquí el código del proyecto web de Adobe Fonts
+  (The Henston + IvyPresto Display + Neue Haas Grotesk Text) y borrar el enlace de Google Fonts:
+  <link rel="stylesheet" href="https://use.typekit.net/XXXXXXX.css">
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Marcellus&display=swap">
+<style>
+:root{
+  --bone:#F4F0EA; --paper:#EAE3D9; --ink:#211D1A; --quiet:#675D55; --rule:#D9CEC0;
+  --copper:#99461A; --copper-2:#E4A271;
+  /* Primero el nombre de Adobe Fonts; después la sustituta de la vista previa */
+  --f-display:"the-henston","Marcellus",Georgia,serif;
+  --f-italic:"ivypresto-display","Cormorant Garamond",Georgia,serif;
+  --f-text:"neue-haas-grotesk-text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --pad:clamp(18px,3vw,40px);
+  --card-h:min(54vh,560px);
+  --cy:calc(50% - var(--card-h)*.09);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bone);color:var(--ink)}
+body{font-family:var(--f-text);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-transform:inherit;letter-spacing:inherit}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px}
+html[lang="es"] [data-l="en"],html[lang="en"] [data-l="es"]{display:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink);color:var(--bone);padding:10px 14px;text-decoration:none}
+.skip:focus{top:12px}
+.caps{font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+
+/* ---------- Encabezado ---------- */
+.top{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px var(--pad) 18px;pointer-events:none;transition:background .3s}
+.top>*{pointer-events:auto}
+.logo{display:block}
+.logo img{height:34px;width:auto}
+.tagline{position:absolute;left:50%;transform:translateX(-50%);margin:0;color:var(--quiet);white-space:nowrap}
+.top-links{display:flex;align-items:center;gap:22px}
+.top-links a{text-decoration:none}
+.top-links a:hover{color:var(--copper)}
+.top-close{display:none;align-items:center;min-height:44px;padding:0 2px;text-decoration:none;color:var(--ink)}
+.scrolled .top{background:linear-gradient(var(--bone) 64%,rgba(244,240,234,0))}
+.lang{display:flex;align-items:center;gap:4px;color:var(--quiet)}
+.lang button{padding:6px 3px;color:var(--quiet)}
+.lang button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:5px}
+
+/* ---------- Vistas ---------- */
+.view{background:var(--bone)}
+.js,.js body{height:100%;overflow:hidden}
+.js .view{position:fixed;inset:0;opacity:0;visibility:hidden;transition:opacity .55s var(--ease),visibility 0s linear .55s}
+.js .view.is-active{opacity:1;visibility:visible;transition:opacity .55s var(--ease)}
+
+/* ---------- Trabajo: carrusel curvo ---------- */
+.view-work{overflow:hidden;touch-action:pan-y}
+.stage{position:absolute;left:0;right:0;top:calc(var(--cy) - var(--card-h)*.6);height:calc(var(--card-h)*1.2);perspective:1600px;perspective-origin:50% 50%;cursor:grab;user-select:none;-webkit-user-select:none;outline:none}
+.stage:focus-visible{outline:none}
+.stage:focus-visible .card.is-current{outline:2px solid var(--copper);outline-offset:6px}
+.stage.dragging{cursor:grabbing}
+.ring{position:absolute;inset:0;margin:0;padding:0;list-style:none;transform-style:preserve-3d}
+.card{position:absolute;left:50%;top:50%;width:calc(var(--card-h)*.75);height:var(--card-h);margin:calc(var(--card-h)*-.5) 0 0 calc(var(--card-h)*-.375);will-change:transform,opacity;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.card a{display:block;width:100%;height:100%;position:relative;-webkit-user-drag:none;-webkit-tap-highlight-color:transparent}
+.card img{width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%);background:var(--paper);pointer-events:none}
+.card video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--op,50% 50%);pointer-events:none;opacity:0;transition:opacity .6s var(--ease)}
+.card video.on{opacity:1}
+/* velo suave para que el nombre vertical se lea también sobre fotos claras */
+.card a::after{content:"";position:absolute;z-index:1;left:0;bottom:0;width:62%;height:58%;background:radial-gradient(120% 100% at 0% 100%,rgba(20,16,14,.5),rgba(20,16,14,0) 70%);opacity:var(--far,1);pointer-events:none}
+.card-name{position:absolute;z-index:2;left:12px;bottom:14px;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font-family:var(--f-italic);font-style:italic;font-weight:300;font-size:clamp(19px,1.6vw,26px);line-height:1;color:var(--bone);opacity:var(--far,1);text-shadow:0 1px 14px rgba(0,0,0,.45);pointer-events:none}
+.now-title{position:absolute;left:50%;top:var(--cy);z-index:5;margin:0;width:min(94vw,1180px);transform:translate(-50%,-50%) rotate(-4deg);text-align:center;pointer-events:none;font-family:var(--f-italic);font-style:italic;font-weight:300;font-size:clamp(46px,7.6vw,128px);line-height:.92;letter-spacing:-.01em;color:#F4F0EA;mix-blend-mode:difference}
+.now-title span{display:inline-block;transition:opacity .22s var(--ease),transform .4s var(--ease)}
+.now-title.swap span{opacity:0;transform:translateY(.12em)}
+.now-meta{position:absolute;left:50%;top:calc(var(--cy) + var(--card-h)*.5 + 28px);transform:translateX(-50%);display:flex;align-items:baseline;gap:18px;white-space:nowrap;margin:0}
+.count{font-variant-numeric:tabular-nums;color:var(--quiet)}
+.now-line{color:var(--ink)}
+.open-btn{color:var(--copper);border-bottom:1px solid currentColor;padding-bottom:1px}
+.open-btn:hover{color:var(--ink)}
+.filters{position:absolute;left:var(--pad);bottom:30px;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px;z-index:6}
+.filters button{display:flex;align-items:center;gap:8px;color:var(--quiet);padding:2px 0}
+.filters button::before{content:"";width:0;height:1px;background:var(--copper);transition:width .3s var(--ease)}
+.filters button[aria-pressed="true"]{color:var(--ink)}
+.filters button[aria-pressed="true"]::before{width:16px}
+.filters button:hover{color:var(--ink)}
+.filters sup{font-size:10px;letter-spacing:0;color:var(--quiet);margin-left:-3px}
+.hint{position:absolute;right:calc(var(--pad) + 140px);bottom:36px;margin:0;color:var(--quiet);transition:opacity .6s}
+.hint.gone{opacity:0}
+
+/* ---------- Dial ---------- */
+.dial{position:fixed;left:50%;bottom:0;z-index:30;width:420px;height:178px;font-size:10.5px;letter-spacing:.13em;transform:translateX(-50%);transition:opacity .4s,visibility .4s}
+.dial::before{content:"";position:absolute;inset:-40px -90px 0;z-index:-1;background:radial-gradient(closest-side at 50% 100%,var(--bone) 62%,rgba(244,240,234,0));pointer-events:none}
+.dial ul{margin:0;padding:0;list-style:none}
+.dial li{position:absolute;left:50%;bottom:14px;width:0;height:0;transform:rotate(var(--a))}
+.dial a{position:absolute;left:0;bottom:134px;transform:translateX(-50%);padding:4px 3px;text-decoration:none;white-space:nowrap;color:var(--quiet);transition:color .25s}
+.dial a:hover{color:var(--copper)}
+.dial a[aria-current="page"]{color:var(--ink)}
+.face{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.face line{stroke:var(--quiet);stroke-width:1}
+.face line.major{stroke:var(--ink);stroke-width:1.2}
+.needle{position:absolute;left:50%;bottom:14px;width:0;height:0;transform:rotate(var(--needle,-64deg));transition:transform .95s cubic-bezier(.34,1.5,.64,1);pointer-events:none}
+.needle::before{content:"";position:absolute;left:-.75px;bottom:0;width:1.5px;height:112px;background:var(--copper)}
+.needle::after{content:"";position:absolute;left:-6px;bottom:66px;width:12px;height:7px;background:var(--copper)}
+.pivot{position:absolute;left:50%;bottom:9px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--ink);pointer-events:none}
+
+/* Desvanecido inferior en las páginas de texto */
+.fade{position:fixed;left:0;right:0;bottom:0;height:150px;z-index:25;pointer-events:none;background:linear-gradient(to top,var(--bone) 42%,rgba(244,240,234,0));opacity:0;transition:opacity .4s}
+html.js:not([data-view="trabajo"]) .fade{opacity:1}
+
+/* ---------- Sello circular ---------- */
+.badge{position:fixed;right:var(--pad);bottom:22px;z-index:30;width:112px;height:112px;display:block;transition:opacity .4s,visibility .4s}
+.badge svg{width:100%;height:100%;animation:spin 40s linear infinite}
+.badge text{font-family:var(--f-text);font-size:9.4px;letter-spacing:.2em;fill:var(--ink)}
+.badge img{position:absolute;left:50%;top:50%;height:50%;transform:translate(-50%,-50%);transition:transform .5s var(--ease)}
+.badge:hover img{transform:translate(-50%,-50%) rotate(-8deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ---------- Páginas ---------- */
+.view-page{overflow-y:auto;overscroll-behavior:contain;padding:128px clamp(20px,6vw,96px) 240px}
+.page{max-width:1180px;margin:0 auto}
+.kicker{font-family:var(--f-display);color:var(--copper);font-size:14px;letter-spacing:.22em;margin:0 0 20px}
+.page h2{font-family:var(--f-display);font-weight:400;font-size:clamp(46px,6.6vw,108px);line-height:.98;letter-spacing:-.005em;margin:0 0 30px}
+.page h2:focus{outline:none}
+.lead{font-family:var(--f-italic);font-style:italic;font-weight:300;font-size:clamp(28px,3vw,44px);line-height:1.1;max-width:20ch;margin:0 0 26px}
+.prose{max-width:56ch}
+.prose p{margin:0 0 14px}
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,80px);align-items:start}
+.pair{position:relative;padding-top:40px}
+.pair img{width:72%;aspect-ratio:3/4;object-fit:cover}
+.pair img+img{width:56%;margin:-34% 0 0 auto}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin:44px 0 36px;padding:0;list-style:none;counter-reset:s}
+.svc li{border-top:1px solid var(--rule);padding:18px 0 26px;counter-increment:s}
+.svc h3{display:flex;align-items:baseline;gap:12px;margin:0 0 6px;font-family:var(--f-display);font-weight:400;font-size:22px;line-height:1.2}
+.svc h3::before{content:counter(s,upper-roman);min-width:26px;font-family:var(--f-italic);font-style:italic;font-size:19px;color:var(--copper)}
+.svc p{margin:0 0 0 38px;color:var(--quiet);max-width:40ch}
+.link{display:inline-flex;gap:10px;align-items:baseline;color:var(--copper);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+.link:hover{color:var(--ink)}
+.note{border-left:2px solid var(--copper);padding:4px 0 4px 16px;max-width:52ch;margin:0 0 56px}
+.note strong{font-weight:600}
+.sub{font-family:var(--f-display);font-weight:400;font-size:28px;margin:64px 0 8px}
+.sub-lead{color:var(--quiet);max-width:56ch;margin:0 0 28px}
+.looks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:0;padding:0;list-style:none}
+.look img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.look h4{margin:14px 0 2px;font-family:var(--f-italic);font-style:italic;font-weight:400;font-size:27px;line-height:1.05}
+.look p{margin:0;color:var(--quiet);font-size:13.5px}
+.sw{display:flex;margin-top:12px}
+.sw i{display:block;width:22px;height:22px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:0;padding:0;list-style:none;counter-reset:st}
+.steps li{counter-increment:st;border-top:1px solid var(--ink);padding-top:14px}
+.steps li::before{content:counter(st,decimal-leading-zero);display:block;font-family:var(--f-italic);font-style:italic;font-size:34px;line-height:1;color:var(--copper);margin-bottom:10px}
+.steps h4{margin:0 0 6px;font-weight:600;font-size:15px}
+.steps p{margin:0;color:var(--quiet);font-size:14px}
+.about-mark{display:grid;place-items:center;padding:30px 0}
+.about-mark img{height:min(46vh,420px);width:auto}
+.about-mark p{margin:18px 0 0;color:var(--quiet);text-align:center}
+.statement{font-family:var(--f-display);font-size:clamp(26px,2.6vw,38px);line-height:1.22;max-width:24ch;margin:0 0 28px}
+.kit{margin:40px 0 0;padding:20px 0 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:auto 1fr;gap:8px 22px;max-width:640px}
+.kit dt{color:var(--quiet)}
+.kit dd{margin:0}
+.view-contact .page{display:grid;align-content:center;min-height:calc(100vh - 380px)}
+.big-ask{font-family:var(--f-italic)!important;font-style:italic;font-weight:300!important;font-size:clamp(56px,9vw,150px)!important;line-height:.9!important;letter-spacing:-.015em!important;max-width:12ch}
+.big-ask em{font-style:normal;color:var(--copper)}
+.ways{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:0 48px;max-width:1100px;margin:30px 0 0}
+.way{border-top:1px solid var(--ink);padding:16px 0 10px}
+.way .caps{color:var(--quiet);margin:0 0 8px}
+.way .value{font-family:var(--f-display);font-size:clamp(20px,2vw,28px);margin:0 0 14px;overflow-wrap:anywhere}
+.way .value a{text-decoration:none}
+.way .row{display:flex;gap:18px;align-items:center}
+.status{min-height:1.4em;margin:8px 0 0;color:var(--quiet);font-size:13px}
+.where{margin:36px 0 0;color:var(--quiet)}
+.foot{margin-top:80px;color:var(--quiet);font-size:12px}
+
+/* ---------- Foto ampliada ---------- */
+.proj{display:none}
+.pv{position:fixed;inset:0;z-index:55;overflow-y:auto;overscroll-behavior:contain;background:var(--bone);opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility 0s linear .45s}
+.pv.is-open{opacity:1;visibility:visible;transition:opacity .45s var(--ease)}
+.pv-in{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,27vw,420px);grid-template-rows:auto 1fr;grid-template-areas:"wall head" "wall body";column-gap:clamp(32px,4.5vw,72px);min-height:100%;padding:92px var(--pad) 48px}
+.pv-wall{grid-area:wall;position:sticky;top:92px;align-self:start;height:calc(100vh - 140px)}
+.pv-work{position:absolute;display:block;margin:0;padding:0;border:0;background:var(--paper);cursor:zoom-in;box-shadow:0 26px 48px -32px rgba(33,29,26,.55),0 3px 8px -5px rgba(33,29,26,.22);-webkit-tap-highlight-color:transparent}
+.pv-work img{display:block;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s var(--ease)}
+.pv-work img.ok{opacity:1}
+.pv-work:focus-visible{outline:1.5px solid var(--copper);outline-offset:6px}
+.pv-head{grid-area:head;padding-top:6px}
+.pv-reel{position:relative;margin:0 auto;background:#15110f;box-shadow:0 30px 60px -38px rgba(33,29,26,.6),0 3px 8px -5px rgba(33,29,26,.22)}
+.pv-reel video{display:block;width:100%;height:100%;object-fit:cover}
+.pv-frames{grid-area:frames;position:relative;display:none}
+.pv-vid .pv-frames{display:block;margin-top:clamp(40px,5vw,76px)}
+.pv-vid .pv-in{grid-template-rows:auto 1fr auto;grid-template-areas:"wall head" "wall body" "frames frames"}
+.pv-vid .pv-wall{position:relative;top:auto}
+.pv-text{grid-area:body}
+.pv-zoom{position:fixed;inset:0;z-index:4;display:block;width:100%;padding:0;border:0;background:rgba(244,240,234,.97);cursor:zoom-out;opacity:0;transition:opacity .35s var(--ease)}
+.pv-zoom.is-on{opacity:1}
+.pv-zoom[hidden]{display:none}
+.pv-zoom img{position:fixed;display:block;object-fit:cover;box-shadow:0 40px 80px -50px rgba(33,29,26,.6)}
+.pv-zoom:focus-visible{outline:none}
+.c-empty{margin:0;padding:30px 20px;border:1px dashed var(--rule);color:var(--quiet);text-align:center}
+.pv-kicker{margin:0 0 14px;font-family:var(--f-display);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--copper)}
+.pv-kicker:empty{display:none}
+.pv-title{margin:0;font-family:var(--f-italic);font-style:italic;font-weight:300;font-size:clamp(48px,5vw,86px);line-height:.92;letter-spacing:-.01em}
+.pv-title:focus{outline:none}
+.pv-line{margin:14px 0 0;color:var(--quiet)}
+.pv-body:empty{display:none}
+.pv-body{margin-top:36px;max-width:44ch}
+.pv-body p{margin:0 0 12px}
+.pv-body h3:first-child{margin-top:0}
+.pv-body h3{margin:30px 0 8px;font-family:var(--f-display);font-weight:400;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--copper)}
+.c-quote{margin:0 0 6px;font-family:var(--f-italic);font-style:italic;font-weight:300;font-size:clamp(28px,2.4vw,36px);line-height:1.12;max-width:16ch}
+.c-quote::before{content:"";display:block;width:28px;height:1.5px;margin-bottom:18px;background:var(--copper)}
+.c-palette{display:grid;grid-template-columns:repeat(5,1fr);margin:18px 0 0;padding:0;list-style:none}
+.c-palette li{display:flex;flex-direction:column;gap:7px}
+.c-palette i{display:block;height:46px}
+.c-palette span{font-size:10px;letter-spacing:.08em;color:var(--quiet);font-variant-numeric:tabular-nums}
+.c-groups{display:grid;grid-template-columns:3fr 2fr;margin:10px 0 0!important;color:var(--quiet)}
+.c-groups>span{border-top:1px solid var(--rule);padding-top:6px;margin-right:6px}
+.c-tech{display:grid;grid-template-columns:auto 1fr;gap:7px 20px;margin:32px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.c-tech dt{color:var(--quiet)}
+.c-tech dd{margin:0}
+.pv-foot{display:flex;justify-content:space-between;gap:20px;margin-top:40px;padding-top:16px;border-top:1px solid var(--rule)}
+.pv-foot a{text-decoration:none}
+.pv-close{color:var(--ink)}
+.pv-nextproj{color:var(--copper);text-align:right}
+.pv-close:hover,.pv-nextproj:hover{color:var(--copper)}
+.pv-x{position:fixed;top:80px;right:var(--pad);z-index:2;text-decoration:none;color:var(--ink)}
+.pv-x:hover{color:var(--copper)}
+.pv-ghost{position:fixed;z-index:70;overflow:hidden;pointer-events:none;background:var(--paper)}
+.pv-ghost img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.pv-open .top{background:linear-gradient(var(--bone) 70%,rgba(244,240,234,0))}
+.pv-open .dial,.pv-open .badge,.pv-open .fade{opacity:0!important;visibility:hidden}
+
+/* ---------- Sin JavaScript ---------- */
+.no-js .stage{position:static;height:auto;perspective:none;overflow-x:auto;padding:120px var(--pad) 20px}
+.no-js .ring{position:static;display:flex;gap:16px}
+.no-js .card{position:static;margin:0;flex:0 0 auto;width:min(60vw,320px);height:auto}
+.no-js .card img{aspect-ratio:3/4;height:auto}
+.no-js .now-title,.no-js .now-meta,.no-js .filters,.no-js .hint,.no-js .face,.no-js .needle,.no-js .pivot,.no-js .badge{display:none}
+.no-js .dial{position:static;transform:none;width:auto;height:auto;padding:0 var(--pad)}
+.no-js .dial ul{display:flex;flex-wrap:wrap;gap:16px}
+.no-js .dial li,.no-js .dial a{position:static;transform:none;width:auto;height:auto}
+.no-js .top{position:static}
+.no-js .view-page{padding-top:40px;padding-bottom:60px}
+.no-js .proj{display:block;padding:24px var(--pad)}
+.no-js .proj h2{font-family:var(--f-italic);font-style:italic;font-weight:300;font-size:36px;margin:0}
+.no-js .proj-photos{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.no-js .proj-photos img{height:160px;width:auto}
+.no-js .proj-concept{max-width:60ch}
+.no-js .proj-video{display:inline-block;margin-top:10px}
+.no-js .pv{display:none}
+
+/* ---------- Pantallas medianas y móviles ---------- */
+@media (max-width:1100px){.tagline{display:none}.hint{display:none}}
+@media (max-width:900px){
+  .pv-in{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"head" "wall" "body";row-gap:30px;padding:84px 18px 40px}
+  .pv-wall{position:relative;top:auto;height:auto}
+  .pv-vid .pv-in{grid-template-rows:none;grid-template-areas:"head" "wall" "frames" "body"}
+  .pv-vid .pv-frames{margin-top:0}
+  .pv-head,.pv-text{width:100%;max-width:560px;justify-self:center}
+  .pv-body{margin-top:0}
+  .pv-x{display:none}
+  .pv-open .top-links{display:none}
+  .pv-open .top-close{display:inline-flex}
+  .split{grid-template-columns:1fr}
+  .pair{max-width:520px}
+  .looks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:700px){
+  :root{--card-h:min(46vh,400px);--cy:calc(50% - var(--card-h)*.2)}
+  .caps{font-size:11.5px}
+  .logo img{height:25px}
+  .top{padding-top:8px;padding-bottom:8px}
+  .top-links{gap:12px}
+  .top-links .tl-mail{display:none}
+  .top-links a,.lang button{display:inline-flex;align-items:center;min-height:44px;padding:0 5px}
+  .open-btn{padding-top:13px}
+  .filters button{padding:12px 0}
+  .filters{left:0;right:0;top:58px;bottom:auto;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;gap:18px;padding:4px var(--pad);scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button::before{display:none}
+  .filters button[aria-pressed="true"]{text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:5px}
+  .now-title{font-size:clamp(40px,12.5vw,64px);transform:translate(-50%,-50%) rotate(-5deg)}
+  .now-meta{flex-wrap:wrap;justify-content:center;white-space:normal;width:90vw;gap:4px 14px;text-align:center}
+  .badge{display:none}
+  .dial{font-size:12.5px;transform:translateX(-50%) scale(.8);transform-origin:50% 100%}
+  .view-page{padding:104px 20px 210px}
+  .fade{height:200px;background:linear-gradient(to top,var(--bone) 58%,rgba(244,240,234,0))}
+  .svc{grid-template-columns:1fr}
+  .ways{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .looks{gap:16px}
+  .look h4{font-size:22px}
+}
+@media (max-height:820px) and (min-width:701px){
+  :root{--card-h:min(50vh,520px);--cy:calc(50% - var(--card-h)*.15)}
+  .dial{transform:translateX(-50%) scale(.82);transform-origin:50% 100%}
+  .badge{transform:scale(.85);transform-origin:100% 100%}
+  .filters{bottom:22px}
+}
+@media (max-height:560px){
+  .dial{width:auto;height:auto;bottom:8px;font-size:11.5px;transform:translateX(-50%)}
+  .dial::before{inset:-18px -44px -8px;background:radial-gradient(closest-side,var(--bone) 70%,rgba(244,240,234,0))}
+  .face,.needle,.pivot{display:none}
+  .dial ul{display:flex;gap:2px}
+  .dial li{position:static;transform:none;width:auto;height:auto}
+  .dial a{position:static;display:block;transform:none;padding:12px 9px}
+  .dial a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:5px}
+  .badge,.hint{display:none}
+  .fade{height:90px}
+  .view-page{padding-bottom:110px}
+  .view-page{padding-top:96px}
+  :root{--card-h:min(44vh,400px);--cy:calc(50% + 2px)}
+  .filters{left:0;right:0;top:58px;bottom:auto;flex-direction:row;gap:18px;padding:0 var(--pad)}
+  .filters button{padding:10px 0}
+  .filters button::before{display:none}
+  .filters button[aria-pressed="true"]{text-decoration:underline;text-decoration-color:var(--copper);text-underline-offset:5px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .badge svg{animation:none}
+  .js .view,.pv,.pv-work img,.pv-zoom,.needle,.now-title span{transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+
+<header class="top">
+  <a class="logo" href="#trabajo"><img src="brand/logo-horizontal-color.svg" alt="Un violín grande Productions" width="250" height="36"></a>
+  <p class="tagline caps"><span data-l="es">Fotografía · Video · Dirección de arte — Bogotá</span><span data-l="en">Photography · Film · Art direction — Bogotá</span></p>
+  <div class="top-links caps">
+    <a class="tl-wa" href="https://wa.me/573203943959">WhatsApp</a>
+    <a class="tl-mail" href="mailto:sebastianpaezfotografia@gmail.com"><span data-l="es">Correo</span><span data-l="en">Email</span></a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set="es" aria-pressed="true">ES</button><span aria-hidden="true">/</span><button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <a class="top-close caps" href="#trabajo">× <span data-l="es">Cerrar</span><span data-l="en">Close</span></a>
+</header>
+
+<main id="main">
+
+<!-- I · TRABAJO -->
+<section id="trabajo" class="view view-work is-active" aria-labelledby="h-trabajo">
+  <h1 id="h-trabajo" class="sr-only" tabindex="-1" data-focus><span data-l="es">Sebastián Páez — fotografía y video en Bogotá. Trabajos</span><span data-l="en">Sebastián Páez — photography and film in Bogotá. Work</span></h1>
+  <div class="stage" tabindex="0" role="group" aria-roledescription="carrusel" aria-label="Trabajos · flechas izquierda y derecha para moverse, Enter para abrir">
+    <ul class="ring">
+      <li class="card" data-project="nicolas-vera"><a href="#p-nicolas-vera"><img src="img/carrusel/nicolas-vera.jpg" alt="Nicolás Vera mira hacia arriba con un cuello de crisantemos blancos" width="900" height="1200"><span class="card-name" aria-hidden="true">Nicolás Vera</span></a></li>
+      <li class="card" data-project="naima-gambini"><a href="#p-naima-gambini"><img src="img/carrusel/naima-gambini.jpg" alt="Naíma Gambini con el mástil de su instrumento frente al rostro" width="900" height="1200"><span class="card-name" aria-hidden="true">Naíma Gambini</span></a></li>
+      <li class="card" data-project="el-andariego" data-video="vid/el-andariego-card.mp4" style="--op:55% 50%"><a href="#p-el-andariego"><img src="vid/el-andariego-poster.jpg" alt="Pedales de bronce de un piano vertical en penumbra" width="1920" height="1080"><span class="card-name" aria-hidden="true">El Andariego</span></a></li>
+      <li class="card" data-project="luna-rodriguez" data-start><a href="#p-luna-rodriguez"><img src="img/carrusel/luna-rodriguez.jpg" alt="Luna Rodriguez Montes con un velo de lino y el clarinete, en luz dorada" width="900" height="1200"><span class="card-name" aria-hidden="true">Luna Rodriguez Montes</span></a></li>
+      <li class="card" data-project="equilibrios-sonoros" data-video="vid/equilibrios-sonoros-card.mp4" style="--op:60% 50%"><a href="#p-equilibrios-sonoros"><img src="vid/equilibrios-sonoros-poster.jpg" alt="Una mano sostiene una esfera de luz en la oscuridad" width="1920" height="1080"><span class="card-name" aria-hidden="true">Equilibrios sonoros</span></a></li>
+      <li class="card" data-project="julien-faure"><a href="#p-julien-faure"><img src="img/carrusel/julien-faure.jpg" alt="Julien Faure con suéter café sobre fondo verde" width="900" height="1200"><span class="card-name" aria-hidden="true">Julien Faure</span></a></li>
+      <li class="card" data-project="ensayo"><a href="#p-ensayo"><img src="img/carrusel/ensayo-piano.jpg" alt="Interior de un piano de cola: cuerdas y arpa dorada en luz cálida" width="810" height="1080"><span class="card-name" aria-hidden="true"><span data-l="es">Ensayo de música de cámara</span><span data-l="en">Chamber music rehearsal</span></span></a></li>
+      <li class="card" data-project="juan-pablo-diaz"><a href="#p-juan-pablo-diaz"><img src="img/carrusel/juan-pablo-diaz.jpg" alt="Juan Pablo Díaz Rodriguez recostado sobre su violonchelo, mirando a cámara" width="900" height="1200"><span class="card-name" aria-hidden="true">Juan Pablo Díaz Rodriguez</span></a></li>
+      <li class="card" data-project="videoclip"><a href="#p-videoclip"><img src="img/carrusel/videoclip-retrato.jpg" alt="Retrato frontal en luz azul con humo" width="810" height="1080"><span class="card-name" aria-hidden="true"><span data-l="es">Videoclip de cuerdas</span><span data-l="en">String music video</span></span></a></li>
+      <li class="card" data-project="retrato-azul"><a href="#p-retrato-azul"><img src="img/carrusel/retrato-azul.jpg" alt="Retrato con gafas redondas mirando hacia arriba, sobre fondo azul oscuro" width="900" height="1200"><span class="card-name" aria-hidden="true"><span data-l="es">Retrato en azul</span><span data-l="en">Portrait in blue</span></span></a></li>
+      <li class="card" data-project="juan-ma-echeverry"><a href="#p-juan-ma-echeverry"><img src="img/carrusel/juan-ma-echeverry.jpg" alt="Primer plano de Juan Ma Echeverry en luz cálida de lámpara" width="900" height="1200"><span class="card-name" aria-hidden="true">Juan Ma Echeverry</span></a></li>
+      <li class="card" data-project="presentacion"><a href="#p-presentacion"><img src="img/carrusel/presentacion-ruana.jpg" alt="Artista con sombrero y ruana frente al piano" width="900" height="1200"><span class="card-name" aria-hidden="true"><span data-l="es">Video de presentación</span><span data-l="en">Artist presentation video</span></span></a></li>
+      <li class="card" data-project="duo-varua"><a href="#p-duo-varua"><img src="img/carrusel/duo-varua.jpg" alt="El dúo frente a un piano de cola, con el saxofón en el centro" width="900" height="1200"><span class="card-name" aria-hidden="true">Dúo Varua</span></a></li>
+      <li class="card" data-project="juan-ma-isa"><a href="#p-juan-ma-isa"><img src="img/carrusel/juan-ma-isa.jpg" alt="La cantante, con los ojos cerrados, frente al micrófono" width="900" height="1200"><span class="card-name" aria-hidden="true"><span data-l="es">Juan Ma e Isa</span><span data-l="en">Juan Ma &amp; Isa</span></span></a></li>
+      <li class="card" data-project="entrevistas" data-video="vid/entrevistas-card.mp4" style="--op:60% 50%"><a href="#p-entrevistas"><img src="vid/entrevistas-poster.jpg" alt="Entrevistado con gafas en un sillón, con luz cálida de lámpara" width="1920" height="1080"><span class="card-name" aria-hidden="true"><span data-l="es">Entrevistas</span><span data-l="en">Interviews</span></span></a></li>
+    </ul>
+  </div>
+  <p class="now-title" aria-hidden="true"><span></span></p>
+  <p class="now-meta caps"><span class="count"></span><span class="now-line"></span><button type="button" class="open-btn caps"><span data-l="es">Ver proyecto</span><span data-l="en">View project</span> →</button></p>
+  <p id="live" class="sr-only" aria-live="polite"></p>
+  <ul class="filters caps" aria-label="Filtrar trabajos">
+    <li><button type="button" data-f="todo" aria-pressed="true"><span data-l="es">Todo</span><span data-l="en">All</span><sup></sup></button></li>
+    <li><button type="button" data-f="musica" aria-pressed="false"><span data-l="es">Música</span><span data-l="en">Music</span><sup></sup></button></li>
+    <li><button type="button" data-f="retrato" aria-pressed="false"><span data-l="es">Retrato</span><span data-l="en">Portrait</span><sup></sup></button></li>
+    <li><button type="button" data-f="marcas" aria-pressed="false"><span data-l="es">Marcas</span><span data-l="en">Brands</span><sup></sup></button></li>
+    <li><button type="button" data-f="video" aria-pressed="false">Video<sup></sup></button></li>
+  </ul>
+  <p class="hint caps" aria-hidden="true"><span data-l="es">Arrastra o usa las flechas</span><span data-l="en">Drag or use the arrow keys</span></p>
+</section>
+
+<!-- II · MÚSICOS -->
+<section id="musicos" class="view view-page" aria-labelledby="h-musicos">
+  <div class="page split">
+    <div>
+      <p class="kicker">II</p>
+      <h2 id="h-musicos" tabindex="-1" data-focus><span data-l="es">Para músicos</span><span data-l="en">For musicians</span></h2>
+      <p class="lead"><span data-l="es">Soy violista: sé cómo se mueve un arco y dónde poner la cámara sin estorbar.</span><span data-l="en">I'm a violist, so I know how a bow moves and where the camera can stand without getting in the way.</span></p>
+      <div class="prose"><p><span data-l="es">Ensayos, videoclips, retratos y videos de presentación. En cada proyecto llevo la dirección de arte, la cámara y el color, para que la imagen se parezca a tu música.</span><span data-l="en">Rehearsals, music videos, portraits and artist presentation videos. On every project I handle art direction, camera and color, so the images feel like your music.</span></p></div>
+      <ul class="svc">
+        <li><h3><span data-l="es">Ensayos y conciertos</span><span data-l="en">Rehearsals and concerts</span></h3><p><span data-l="es">Una cámara discreta que acompaña la música sin interrumpirla.</span><span data-l="en">A discreet camera that follows the music without interrupting it.</span></p></li>
+        <li><h3><span data-l="es">Videoclips</span><span data-l="en">Music videos</span></h3><p><span data-l="es">Concepto, dirección de arte y color construidos alrededor de la canción.</span><span data-l="en">Concept, art direction and color built around the song.</span></p></li>
+        <li><h3><span data-l="es">Retratos y fotos de prensa</span><span data-l="en">Portraits and press photos</span></h3><p><span data-l="es">Para portadas, programas de mano, carteles y redes.</span><span data-l="en">For album covers, concert programs, posters and social media.</span></p></li>
+        <li><h3><span data-l="es">Videos de presentación</span><span data-l="en">Artist presentation videos</span></h3><p><span data-l="es">Quién eres y cómo suenas, contado en pocos minutos.</span><span data-l="en">Who you are and how you sound, told in a few minutes.</span></p></li>
+      </ul>
+      <a class="link caps" href="#trabajo" data-filter="musica"><span data-l="es">Ver trabajos de música</span><span data-l="en">See music work</span> →</a>
+    </div>
+    <div class="pair" aria-hidden="true">
+      <img src="img/carrusel/luna-rodriguez.jpg" alt="" loading="lazy">
+      <img src="img/carrusel/naima-gambini.jpg" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- III · MARCAS -->
+<section id="marcas" class="view view-page" aria-labelledby="h-marcas">
+  <div class="page">
+    <p class="kicker">III</p>
+    <h2 id="h-marcas" tabindex="-1" data-focus><span data-l="es">Para marcas</span><span data-l="en">For brands</span></h2>
+    <div class="split">
+      <div>
+        <p class="lead"><span data-l="es">Comerciales cortos para redes y pauta.</span><span data-l="en">Short commercials for social and paid media.</span></p>
+        <div class="prose"><p><span data-l="es">Grabo tu producto real en estudio, construyo el mundo a su alrededor con IA y hago el color a mano. Así el producto sale exacto y la pieza se ve como una producción grande.</span><span data-l="en">I shoot your real product in the studio, build the world around it with AI and grade the color by hand. The product stays accurate and the piece looks like a big production.</span></p></div>
+      </div>
+      <ul class="svc" style="margin-top:6px">
+        <li><h3><span data-l="es">Spot de 15 s</span><span data-l="en">15-second spot</span></h3><p><span data-l="es">Un concepto, en vertical y horizontal, listo para Reels, TikTok y YouTube.</span><span data-l="en">One concept, vertical and horizontal, ready for Reels, TikTok and YouTube.</span></p></li>
+        <li><h3><span data-l="es">Spot híbrido de 30 s</span><span data-l="en">30-second hybrid spot</span></h3><p><span data-l="es">Producto grabado en estudio, entornos con IA, color y música original.</span><span data-l="en">Product shot in studio, AI environments, color grading and an original score.</span></p></li>
+        <li><h3><span data-l="es">Variaciones</span><span data-l="en">Variations</span></h3><p><span data-l="es">Nuevos inicios, textos o formatos de un spot aprobado, para probar qué funciona en pauta.</span><span data-l="en">New hooks, copy or formats from an approved spot, to test what works in paid media.</span></p></li>
+        <li><h3><span data-l="es">Mensualidad</span><span data-l="en">Monthly plan</span></h3><p><span data-l="es">Piezas nuevas cada mes para marcas que pautan todo el tiempo.</span><span data-l="en">Fresh pieces every month for brands that advertise all year.</span></p></li>
+      </ul>
+    </div>
+    <p class="note"><strong><span data-l="es">Uso incluido.</span><span data-l="en">Usage included.</span></strong> <span data-l="es">El precio cubre el uso en redes y en pauta, sin límite de tiempo.</span><span data-l="en">The fee covers organic and paid use, with no time limit.</span></p>
+
+    <h3 class="sub"><span data-l="es">Cuatro looks de partida</span><span data-l="en">Four starting looks</span></h3>
+    <p class="sub-lead"><span data-l="es">Cada proyecto toma uno y lo ajusta a la identidad de la marca.</span><span data-l="en">Each project takes one and adapts it to the brand.</span></p>
+    <ul class="looks">
+      <li class="look"><img src="img/carrusel/ensayo-duo.jpg" alt="Pianista iluminado de lado, ejemplo del look Madera y cobre" loading="lazy"><h4>Madera y cobre</h4><p><span data-l="es">Restaurantes y café</span><span data-l="en">Restaurants and coffee</span></p><div class="sw" aria-hidden="true"><i style="background:#151110"></i><i style="background:#3D1D11"></i><i style="background:#72482D"></i><i style="background:#B89B74"></i><i style="background:#416264"></i></div></li>
+      <li class="look"><img src="img/carrusel/presentacion-piano.jpg" alt="Cantante frente a un piano antiguo, ejemplo del look Sala vintage" loading="lazy"><h4>Sala vintage</h4><p><span data-l="es">Cosmética y moda</span><span data-l="en">Beauty and fashion</span></p><div class="sw" aria-hidden="true"><i style="background:#221613"></i><i style="background:#402A1F"></i><i style="background:#B6703B"></i><i style="background:#D1A973"></i><i style="background:#8E8568"></i></div></li>
+      <li class="look"><img src="img/carrusel/videoclip-contrabajo.jpg" alt="Contrabajista en humo azul, ejemplo del look Noche azul" loading="lazy"><h4>Noche azul</h4><p><span data-l="es">Bebidas y lanzamientos</span><span data-l="en">Drinks and launches</span></p><div class="sw" aria-hidden="true"><i style="background:#0E151B"></i><i style="background:#10293C"></i><i style="background:#134860"></i><i style="background:#4B6F70"></i><i style="background:#D0DECC"></i></div></li>
+      <li class="look"><img src="img/carrusel/entrevista-risa.jpg" alt="Entrevista con luz de lámpara, ejemplo del look Lámpara de casa" loading="lazy"><h4>Lámpara de casa</h4><p><span data-l="es">Testimonios y fundadores</span><span data-l="en">Testimonials and founders</span></p><div class="sw" aria-hidden="true"><i style="background:#120F0D"></i><i style="background:#3E2E1E"></i><i style="background:#8D6940"></i><i style="background:#C49A6B"></i><i style="background:#E8C1A2"></i></div></li>
+    </ul>
+
+    <h3 class="sub"><span data-l="es">Cómo trabajo</span><span data-l="en">How I work</span></h3>
+    <p class="sub-lead"><span data-l="es">Cuatro pasos, con aprobación tuya antes de pasar al siguiente.</span><span data-l="en">Four steps, with your sign-off before moving to the next one.</span></p>
+    <ol class="steps">
+      <li><h4><span data-l="es">Brief y concepto</span><span data-l="en">Brief and concept</span></h4><p><span data-l="es">Entiendo qué tiene que lograr la pieza y quién la va a ver. Propongo un concepto y un look.</span><span data-l="en">I learn what the piece has to achieve and who will watch it, then propose a concept and a look.</span></p></li>
+      <li><h4><span data-l="es">Referencias fijas</span><span data-l="en">Locked references</span></h4><p><span data-l="es">Producto real, personajes, locación, paleta y luz quedan aprobados antes de animar nada.</span><span data-l="en">Real product, characters, location, palette and light are approved before anything moves.</span></p></li>
+      <li><h4><span data-l="es">Rodaje y generación</span><span data-l="en">Shoot and generate</span></h4><p><span data-l="es">Grabo en estudio lo que debe salir exacto y construyo con IA lo que sería caro o imposible de grabar.</span><span data-l="en">I shoot in studio what must be exact and build with AI what would be costly or impossible to film.</span></p></li>
+      <li><h4><span data-l="es">Color, sonido y entrega</span><span data-l="en">Color, sound and delivery</span></h4><p><span data-l="es">Color a mano en DaVinci Resolve, música original y versiones para cada plataforma.</span><span data-l="en">Hand grading in DaVinci Resolve, an original score and versions for every platform.</span></p></li>
+    </ol>
+    <p style="margin-top:48px"><a class="link caps" href="https://wa.me/573203943959"><span data-l="es">Cotiza tu spot por WhatsApp</span><span data-l="en">Get a quote on WhatsApp</span> →</a></p>
+  </div>
+</section>
+
+<!-- IV · SOBRE MÍ -->
+<section id="sobre-mi" class="view view-page" aria-labelledby="h-sobre">
+  <div class="page">
+    <p class="kicker">IV</p>
+    <h2 id="h-sobre" tabindex="-1" data-focus><span data-l="es">Sobre mí</span><span data-l="en">About</span></h2>
+    <div class="split">
+      <div>
+        <p class="statement"><span data-l="es">Soy Sebastián Páez: violista, fotógrafo y videógrafo en Bogotá.</span><span data-l="en">I'm Sebastián Páez: a violist, photographer and videographer based in Bogotá.</span></p>
+        <div class="prose">
+          <p><span data-l="es">Hice un diplomado en fotografía e imagen digital y en mis proyectos llevo la dirección de arte, la cámara y el color. Uso el color como herramienta principal: para que cada imagen represente a quien aparece en ella, no solo para que se vea bonita.</span><span data-l="en">I studied photography and digital imaging, and on my projects I handle art direction, camera and color. Color is my main tool: I use it so every image represents the person in it, not just to make it pretty.</span></p>
+          <p><span data-l="es">Trabajo en español y en inglés, con clientes en Colombia y en el exterior.</span><span data-l="en">I work in Spanish and English, with clients in Colombia and abroad.</span></p>
+        </div>
+        <dl class="kit caps">
+          <dt><span data-l="es">Cámara</span><span data-l="en">Camera</span></dt><dd>Sony FX2 · Sigma 24–70 mm f/2.8 · <span data-l="es">Minolta 700s (análoga)</span><span data-l="en">Minolta 700s (film)</span></dd>
+          <dt><span data-l="es">Luz</span><span data-l="en">Light</span></dt><dd>Godox · Nanlite FS-300B</dd>
+          <dt><span data-l="es">Color</span><span data-l="en">Color</span></dt><dd>DaVinci Resolve · Lightroom · Photoshop</dd>
+        </dl>
+      </div>
+      <div class="about-mark">
+        <img src="brand/simbolo-color.svg" alt="" width="90" height="222">
+        <p class="caps">Un violín grande · Productions</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- V · CONTACTO -->
+<section id="contacto" class="view view-page view-contact" aria-labelledby="h-contacto">
+  <div class="page">
+    <p class="kicker">V</p>
+    <h2 id="h-contacto" class="big-ask" tabindex="-1" data-focus><span data-l="es">Hablemos de tu proyecto<em>.</em></span><span data-l="en">Let's talk about your project<em>.</em></span></h2>
+    <div class="ways">
+      <div class="way">
+        <p class="caps">WhatsApp</p>
+        <p class="value"><a href="https://wa.me/573203943959">+57 320 394 3959</a></p>
+        <div class="row"><a class="link caps" href="https://wa.me/573203943959"><span data-l="es">Abrir WhatsApp</span><span data-l="en">Open WhatsApp</span> →</a></div>
+      </div>
+      <div class="way">
+        <p class="caps"><span data-l="es">Correo</span><span data-l="en">Email</span></p>
+        <p class="value"><a href="mailto:sebastianpaezfotografia@gmail.com">sebastianpaezfotografia@gmail.com</a></p>
+        <div class="row"><button class="link caps" id="copy-email" type="button"><span data-l="es">Copiar correo</span><span data-l="en">Copy email</span></button></div>
+        <p class="status" id="copy-status" role="status"></p>
+      </div>
+    </div>
+    <p class="where caps"><span data-l="es">Bogotá, Colombia · Español e inglés</span><span data-l="en">Bogotá, Colombia · Spanish and English</span> · © 2026 Sebastián Páez</p>
+  </div>
+</section>
+</main>
+
+<!-- PROYECTOS: cada artículo es una foto ampliada; el texto del concepto va en .proj-concept -->
+<div class="projects">
+  <article class="proj" id="p-nicolas-vera" data-id="nicolas-vera" data-cats="retrato">
+    <p class="proj-kicker"><span data-l="es">Contratenor</span><span data-l="en">Countertenor</span></p>
+    <h2>Nicolás Vera</h2>
+    <p class="proj-line"><span data-l="es">Retrato en estudio · 2026</span><span data-l="en">Studio portrait · 2026</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/nicolas-vera/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/nicolas-vera/t/01.jpg" alt="Nicolás Vera mira hacia arriba con un cuello de crisantemos blancos" loading="lazy"></a></li>
+      <li><a href="img/retratos/nicolas-vera/elegidas/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/nicolas-vera/elegidas/t/01.jpg" alt="Nicolás Vera mira hacia arriba con un crisantemo blanco en la mano y chaqueta negra de líneas blancas" loading="lazy"></a></li>
+      <li><a href="img/retratos/nicolas-vera/elegidas/02.jpg" data-w="1350" data-h="1800"><img src="img/retratos/nicolas-vera/elegidas/t/02.jpg" alt="Nicolás Vera de frente, con crisantemos blancos al cuello y saco gris" loading="lazy"></a></li>
+      <li><a href="img/retratos/nicolas-vera/elegidas/03.jpg" data-w="1200" data-h="1800"><img src="img/retratos/nicolas-vera/elegidas/t/03.jpg" alt="Nicolás Vera de perfil mirando hacia arriba, con crisantemos blancos en la barba" loading="lazy"></a></li>
+    </ul>
+    <div class="proj-concept">
+    <blockquote class="c-quote"><span data-l="es">«La corteza está fría, el fuego está adentro.»</span><span data-l="en">“The crust is cold; the fire is inside.”</span></blockquote>
+    <h3><span data-l="es">La idea</span><span data-l="en">The idea</span></h3>
+    <p><span data-l="es">Antes de la sesión conversamos. Nicolás describió su voz como lava, y de ahí salió todo: por fuera, una superficie fría y quieta; por dentro, algo que arde.</span><span data-l="en">Before the shoot we talked. Nicolás described his voice as lava, and everything came from there: a cold, still surface outside, and something burning underneath.</span></p>
+    <h3><span data-l="es">El color</span><span data-l="en">Color</span></h3>
+    <p><span data-l="es">Trabajamos un monocromo por valor: blancos, cremas y negros, sin otro color que compita. Lo único cálido que queda en la foto es la piel, y ahí es donde se asoma el fuego.</span><span data-l="en">We worked in monochrome by value: whites, creams and blacks, with no other color competing. The only warm thing left in the frame is skin, and that is where the fire shows.</span></p>
+    <ul class="c-palette" aria-label="Paleta">
+      <li><i style="background:#E5E8E5"></i><span>E5E8E5</span></li>
+      <li><i style="background:#C8C1AB"></i><span>C8C1AB</span></li>
+      <li><i style="background:#282019"></i><span>282019</span></li>
+      <li><i style="background:#997657"></i><span>997657</span></li>
+      <li><i style="background:#704935"></i><span>704935</span></li>
+    </ul>
+    <p class="c-groups caps"><span><span data-l="es">Corteza</span><span data-l="en">Crust</span></span><span><span data-l="es">Fuego</span><span data-l="en">Fire</span></span></p>
+    <h3><span data-l="es">Para qué</span><span data-l="en">What for</span></h3>
+    <p><span data-l="es">Son retratos para sus audiciones y su página web.</span><span data-l="en">These portraits are for his auditions and his website.</span></p>
+    </div>
+  </article>
+  <article class="proj" id="p-naima-gambini" data-id="naima-gambini" data-cats="retrato">
+    <h2>Naíma Gambini</h2>
+    <p class="proj-line"><span data-l="es">Retrato en estudio · 2026</span><span data-l="en">Studio portrait · 2026</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/naima-gambini/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/naima-gambini/t/01.jpg" alt="Naíma Gambini con el mástil de su instrumento frente al rostro" loading="lazy"></a></li>
+      <li><a href="img/retratos/naima-gambini/elegidas/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/naima-gambini/elegidas/t/01.jpg" alt="Naíma Gambini sentada en el piso con su instrumento, chaqueta café y bufanda" loading="lazy"></a></li>
+      <li><a href="img/retratos/naima-gambini/elegidas/02.jpg" data-w="1200" data-h="1800"><img src="img/retratos/naima-gambini/elegidas/t/02.jpg" alt="Primer plano de Naíma Gambini con bufanda y gafas sobre la cabeza" loading="lazy"></a></li>
+      <li><a href="img/retratos/naima-gambini/elegidas/03.jpg" data-w="1200" data-h="1800"><img src="img/retratos/naima-gambini/elegidas/t/03.jpg" alt="Manos de Naíma Gambini sosteniendo su instrumento junto al jean" loading="lazy"></a></li>
+      <li><a href="img/retratos/naima-gambini/elegidas/04.jpg" data-w="1200" data-h="1800"><img src="img/retratos/naima-gambini/elegidas/t/04.jpg" alt="Naíma Gambini de pie con su instrumento, chaqueta café y bufanda" loading="lazy"></a></li>
+    </ul>
+    <div class="proj-concept">
+    <h3><span data-l="es">Paleta</span><span data-l="en">Palette</span></h3>
+    <ul class="c-palette" aria-label="Paleta">
+      <li><i style="background:#EAECE0"></i><span>EAECE0</span></li>
+      <li><i style="background:#B7BEB1"></i><span>B7BEB1</span></li>
+      <li><i style="background:#DAA784"></i><span>DAA784</span></li>
+      <li><i style="background:#896450"></i><span>896450</span></li>
+      <li><i style="background:#321B16"></i><span>321B16</span></li>
+    </ul>
+    </div>
+  </article>
+  <article class="proj" id="p-ensayo" data-id="ensayo" data-cats="musica video">
+    <h2><span data-l="es">Ensayo de música de cámara</span><span data-l="en">Chamber music rehearsal</span></h2>
+    <p class="proj-line"><span data-l="es">Video · Dirección, cámara y color</span><span data-l="en">Film · Direction, camera and color</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/ensayo-violin.jpg" data-w="1400" data-h="788"><img src="img/t/ensayo-violin.jpg" alt="Violinista en primer plano con el pianista enmarcado bajo el violín" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-luna-rodriguez" data-id="luna-rodriguez" data-cats="retrato">
+    <h2>Luna Rodriguez Montes</h2>
+    <p class="proj-line"><span data-l="es">Retrato en estudio · 2026</span><span data-l="en">Studio portrait · 2026</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/luna-rodriguez/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/luna-rodriguez/t/01.jpg" alt="Luna Rodriguez Montes con un velo de lino y el clarinete, en luz dorada" loading="lazy"></a></li>
+      <li><a href="img/retratos/luna-rodriguez/elegidas/01.jpg" data-w="1800" data-h="1200"><img src="img/retratos/luna-rodriguez/elegidas/t/01.jpg" alt="Luna Rodriguez Montes recostada junto a una silla, con flores secas y el clarinete" loading="lazy"></a></li>
+      <li><a href="img/retratos/luna-rodriguez/elegidas/02.jpg" data-w="1800" data-h="1200"><img src="img/retratos/luna-rodriguez/elegidas/t/02.jpg" alt="Luna Rodriguez Montes recostada con los ojos cerrados, flores secas y el clarinete en la silla" loading="lazy"></a></li>
+      <li><a href="img/retratos/luna-rodriguez/elegidas/03.jpg" data-w="1200" data-h="1800"><img src="img/retratos/luna-rodriguez/elegidas/t/03.jpg" alt="Luna Rodriguez Montes de espaldas en una silla, con flores secas y el clarinete" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-julien-faure" data-id="julien-faure" data-cats="retrato">
+    <h2>Julien Faure</h2>
+    <p class="proj-line"><span data-l="es">Retrato en estudio · 2026</span><span data-l="en">Studio portrait · 2026</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/julien-faure/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/julien-faure/t/01.jpg" alt="Julien Faure con suéter café sobre fondo verde" loading="lazy"></a></li>
+      <li><a href="img/retratos/julien-faure/elegidas/01.jpg" data-w="1800" data-h="1013"><img src="img/retratos/julien-faure/elegidas/t/01.jpg" alt="Julien Faure en blanco y negro, de brazos cruzados sobre fondo oscuro" loading="lazy"></a></li>
+      <li><a href="img/retratos/julien-faure/elegidas/02.jpg" data-w="1200" data-h="1800"><img src="img/retratos/julien-faure/elegidas/t/02.jpg" alt="Julien Faure con partituras en la mano, mirando hacia arriba" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-juan-pablo-diaz" data-id="juan-pablo-diaz" data-cats="retrato">
+    <p class="proj-kicker"><span data-l="es">Violonchelista</span><span data-l="en">Cellist</span></p>
+    <h2>Juan Pablo Díaz Rodriguez</h2>
+    <p class="proj-line"><span data-l="es">Retrato en estudio · 2026</span><span data-l="en">Studio portrait · 2026</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/juan-pablo-diaz/01.jpg" data-w="1351" data-h="1800"><img src="img/retratos/juan-pablo-diaz/t/01.jpg" alt="Juan Pablo Díaz Rodriguez recostado sobre su violonchelo, mirando a cámara" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-pablo-diaz/elegidas/01.jpg" data-w="1351" data-h="1800"><img src="img/retratos/juan-pablo-diaz/elegidas/t/01.jpg" alt="Juan Pablo Díaz Rodriguez toca el violonchelo descalzo sobre fondo blanco" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-pablo-diaz/elegidas/02.jpg" data-w="1200" data-h="1800"><img src="img/retratos/juan-pablo-diaz/elegidas/t/02.jpg" alt="Juan Pablo Díaz Rodriguez sentado con el violonchelo, mirando hacia un lado" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-pablo-diaz/elegidas/03.jpg" data-w="1800" data-h="1200"><img src="img/retratos/juan-pablo-diaz/elegidas/t/03.jpg" alt="Juan Pablo Díaz Rodriguez de perfil, con la mano en el clavijero" loading="lazy"></a></li>
+    </ul>
+    <div class="proj-concept">
+    <blockquote class="c-quote"><span data-l="es">«El cierre de una etapa.»</span><span data-l="en">“Closing a chapter.”</span></blockquote>
+    <h3><span data-l="es">La idea</span><span data-l="en">The idea</span></h3>
+    <p><span data-l="es">Conozco a Juan Pablo del gremio desde hace tiempo. Se graduaba como violonchelista de la Universidad Nacional, y las fotos tenían dos trabajos: ser el afiche de su recital de grado y quedar como recuerdo de ese cierre. Por eso mezclamos lo formal con un aire de moda, con sus gafas incluidas.</span><span data-l="en">I've known Juan Pablo from the music world for a long time. He was graduating as a cellist from the Universidad Nacional, and the photos had two jobs: to be the poster for his graduation recital and to stay as a keepsake of that milestone. So we mixed formal with a touch of fashion, glasses included.</span></p>
+    <h3><span data-l="es">El color</span><span data-l="en">Color</span></h3>
+    <p><span data-l="es">Fondo blanco y camisa blanca: casi todo el color lo ponen la piel y la madera del violonchelo, y el negro de las gafas y el pelo cierra el contraste.</span><span data-l="en">White backdrop, white shirt: almost all the color comes from skin and the cello's wood, and the black of his glasses and hair closes the contrast.</span></p>
+    <ul class="c-palette" aria-label="Paleta">
+      <li><i style="background:#F1F3EF"></i><span>F1F3EF</span></li>
+      <li><i style="background:#D5B398"></i><span>D5B398</span></li>
+      <li><i style="background:#C18D71"></i><span>C18D71</span></li>
+      <li><i style="background:#9D6347"></i><span>9D6347</span></li>
+      <li><i style="background:#261F1A"></i><span>261F1A</span></li>
+    </ul>
+    <h3><span data-l="es">Para qué</span><span data-l="en">What for</span></h3>
+    <p><span data-l="es">El afiche de su recital de grado, el 26 de octubre de 2026 en el Auditorio Virginia Gutiérrez.</span><span data-l="en">The poster for his graduation recital on October 26, 2026, at the Auditorio Virginia Gutiérrez.</span></p>
+    </div>
+  </article>
+  <article class="proj" id="p-videoclip" data-id="videoclip" data-cats="musica video">
+    <h2><span data-l="es">Videoclip de cuerdas</span><span data-l="en">String music video</span></h2>
+    <p class="proj-line"><span data-l="es">Videoclip · Dirección de arte, cámara y color</span><span data-l="en">Music video · Art direction, camera and color</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/videoclip-mascaras.jpg" data-w="1400" data-h="788"><img src="img/t/videoclip-mascaras.jpg" alt="Violinista con máscara al frente de un ensamble en movimiento" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-retrato-azul" data-id="retrato-azul" data-cats="retrato">
+    <h2><span data-l="es">Retrato en azul</span><span data-l="en">Portrait in blue</span></h2>
+    <p class="proj-line"><span data-l="es">Retrato en estudio · 2026</span><span data-l="en">Studio portrait · 2026</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/retrato-azul/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/retrato-azul/t/01.jpg" alt="Retrato con gafas redondas mirando hacia arriba, sobre fondo azul oscuro" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-juan-ma-echeverry" data-id="juan-ma-echeverry" data-cats="retrato">
+    <h2>Juan Ma Echeverry</h2>
+    <p class="proj-line"><span data-l="es">Retrato en casa · 2026</span><span data-l="en">At-home portrait · 2026</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/juan-ma-echeverry/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/juan-ma-echeverry/t/01.jpg" alt="Primer plano de Juan Ma Echeverry en luz cálida de lámpara" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-ma-echeverry/elegidas/01.jpg" data-w="1800" data-h="1200"><img src="img/retratos/juan-ma-echeverry/elegidas/t/01.jpg" alt="Juan Ma Echeverry sentado frente a su piano vertical, con la cabeza hacia atrás" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-ma-echeverry/elegidas/02.jpg" data-w="1200" data-h="1800"><img src="img/retratos/juan-ma-echeverry/elegidas/t/02.jpg" alt="Juan Ma Echeverry toca el piano con la mano en la cabeza" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-ma-echeverry/elegidas/03.jpg" data-w="1200" data-h="1800"><img src="img/retratos/juan-ma-echeverry/elegidas/t/03.jpg" alt="Juan Ma Echeverry de perfil, inclinado, en luz de lámpara" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-ma-echeverry/elegidas/04.jpg" data-w="1800" data-h="1200"><img src="img/retratos/juan-ma-echeverry/elegidas/t/04.jpg" alt="Juan Ma Echeverry sonríe al piano con la partitura abierta" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-presentacion" data-id="presentacion" data-cats="musica video">
+    <h2><span data-l="es">Video de presentación</span><span data-l="en">Artist presentation video</span></h2>
+    <p class="proj-line"><span data-l="es">Video · Dirección y color</span><span data-l="en">Film · Direction and color</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/presentacion-ruana.jpg" data-w="1400" data-h="1050"><img src="img/t/presentacion-ruana.jpg" alt="Artista con sombrero y ruana frente al piano" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-duo-varua" data-id="duo-varua" data-cats="retrato">
+    <h2>Dúo Varua</h2>
+    <p class="proj-line"><span data-l="es">Retrato en auditorio · 2026</span><span data-l="en">Concert hall portrait · 2026</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/duo-varua/01.jpg" data-w="1350" data-h="1800"><img src="img/retratos/duo-varua/t/01.jpg" alt="El dúo frente a un piano de cola, con el saxofón en el centro" loading="lazy"></a></li>
+      <li><a href="img/retratos/duo-varua/elegidas/01.jpg" data-w="1200" data-h="1800"><img src="img/retratos/duo-varua/elegidas/t/01.jpg" alt="El dúo frente a frente sobre el escenario, él con el saxofón" loading="lazy"></a></li>
+      <li><a href="img/retratos/duo-varua/elegidas/02.jpg" data-w="1800" data-h="1200"><img src="img/retratos/duo-varua/elegidas/t/02.jpg" alt="El dúo sentado en las sillas del auditorio, con el saxofón" loading="lazy"></a></li>
+      <li><a href="img/retratos/duo-varua/elegidas/03.jpg" data-w="1800" data-h="1200"><img src="img/retratos/duo-varua/elegidas/t/03.jpg" alt="El dúo de pie entre las sillas del auditorio" loading="lazy"></a></li>
+      <li><a href="img/retratos/duo-varua/elegidas/04.jpg" data-w="1800" data-h="1200"><img src="img/retratos/duo-varua/elegidas/t/04.jpg" alt="El dúo camina por el pasillo del auditorio" loading="lazy"></a></li>
+      <li><a href="img/retratos/duo-varua/elegidas/05.jpg" data-w="1800" data-h="1200"><img src="img/retratos/duo-varua/elegidas/t/05.jpg" alt="Ella en el piso y él en una silla del auditorio, con el saxofón" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-juan-ma-isa" data-id="juan-ma-isa" data-cats="retrato">
+    <h2><span data-l="es">Juan Ma e Isa</span><span data-l="en">Juan Ma &amp; Isa</span></h2>
+    <p class="proj-line"><span data-l="es">Retrato en auditorio · 2025</span><span data-l="en">Concert hall portrait · 2025</span></p>
+    <ul class="proj-photos">
+      <li><a href="img/retratos/juan-ma-isa/01.jpg" data-w="1800" data-h="1200"><img src="img/retratos/juan-ma-isa/t/01.jpg" alt="La cantante, con los ojos cerrados, frente al micrófono" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-ma-isa/elegidas/01.jpg" data-w="1800" data-h="1200"><img src="img/retratos/juan-ma-isa/elegidas/t/01.jpg" alt="Manos del pianista sobre el teclado de un piano de cola" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-ma-isa/elegidas/02.jpg" data-w="1200" data-h="1800"><img src="img/retratos/juan-ma-isa/elegidas/t/02.jpg" alt="La mano de la cantante frente a las luces del auditorio" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-ma-isa/elegidas/03.jpg" data-w="1800" data-h="1012"><img src="img/retratos/juan-ma-isa/elegidas/t/03.jpg" alt="Los dos ríen sentados en las sillas del auditorio" loading="lazy"></a></li>
+      <li><a href="img/retratos/juan-ma-isa/elegidas/04.jpg" data-w="1200" data-h="1800"><img src="img/retratos/juan-ma-isa/elegidas/t/04.jpg" alt="El pianista toca un piano de cola y la cantante se apoya en él, sobre el escenario" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-el-andariego" data-id="el-andariego" data-cats="musica video">
+    <h2>El Andariego</h2>
+    <p class="proj-line"><span data-l="es">Teaser · Video</span><span data-l="en">Teaser · Film</span></p>
+    <a class="proj-video" href="vid/el-andariego-1080.mp4" data-poster="vid/el-andariego-poster.jpg" data-w="1920" data-h="1080"><span data-l="es">Ver el video</span><span data-l="en">Watch the film</span></a>
+    <ul class="proj-photos">
+      <li><a href="img/video/el-andariego/01.jpg" data-w="1800" data-h="1013"><img src="img/video/el-andariego/t/01.jpg" alt="Pedales de bronce de un piano vertical en penumbra" loading="lazy"></a></li>
+      <li><a href="img/video/el-andariego/02.jpg" data-w="1800" data-h="1013"><img src="img/video/el-andariego/t/02.jpg" alt="Mano con un tatuaje en el antebrazo sobre las teclas del piano" loading="lazy"></a></li>
+      <li><a href="img/video/el-andariego/03.jpg" data-w="1800" data-h="1013"><img src="img/video/el-andariego/t/03.jpg" alt="Tocadiscos con un vinilo girando" loading="lazy"></a></li>
+      <li><a href="img/video/el-andariego/04.jpg" data-w="1800" data-h="1013"><img src="img/video/el-andariego/t/04.jpg" alt="Banco de piano de madera frente al teclado" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-equilibrios-sonoros" data-id="equilibrios-sonoros" data-cats="musica video">
+    <h2>Equilibrios sonoros</h2>
+    <p class="proj-line"><span data-l="es">Concierto · Video</span><span data-l="en">Concert · Film</span></p>
+    <a class="proj-video" href="vid/equilibrios-sonoros-1080.mp4" data-poster="vid/equilibrios-sonoros-poster.jpg" data-w="1920" data-h="1080"><span data-l="es">Ver el video</span><span data-l="en">Watch the film</span></a>
+    <ul class="proj-photos">
+      <li><a href="img/video/equilibrios-sonoros/01.jpg" data-w="1800" data-h="1013"><img src="img/video/equilibrios-sonoros/t/01.jpg" alt="Violinista de traje oscuro tocando entre el ensamble de cuerdas" loading="lazy"></a></li>
+      <li><a href="img/video/equilibrios-sonoros/02.jpg" data-w="1800" data-h="1013"><img src="img/video/equilibrios-sonoros/t/02.jpg" alt="Una mano sostiene una esfera de luz en la oscuridad" loading="lazy"></a></li>
+      <li><a href="img/video/equilibrios-sonoros/03.jpg" data-w="1800" data-h="1013"><img src="img/video/equilibrios-sonoros/t/03.jpg" alt="Intérprete con sombrero rojo y los brazos abiertos, con un sombrero en cada mano" loading="lazy"></a></li>
+      <li><a href="img/video/equilibrios-sonoros/04.jpg" data-w="1800" data-h="1013"><img src="img/video/equilibrios-sonoros/t/04.jpg" alt="Violonchelista y actor con delantal entre los violines" loading="lazy"></a></li>
+      <li><a href="img/video/equilibrios-sonoros/05.jpg" data-w="1800" data-h="1013"><img src="img/video/equilibrios-sonoros/t/05.jpg" alt="Actor sentado en escena, rodeado de intérpretes con los ojos vendados" loading="lazy"></a></li>
+    </ul>
+  </article>
+  <article class="proj" id="p-entrevistas" data-id="entrevistas" data-cats="video">
+    <h2><span data-l="es">Entrevistas</span><span data-l="en">Interviews</span></h2>
+    <p class="proj-line"><span data-l="es">Documental · Cámara, luz y color</span><span data-l="en">Documentary · Camera, lighting and color</span></p>
+    <a class="proj-video" href="vid/entrevistas-1080.mp4" data-poster="vid/entrevistas-poster.jpg" data-w="1920" data-h="1080"><span data-l="es">Ver el video</span><span data-l="en">Watch the film</span></a>
+    <ul class="proj-photos">
+      <li><a href="img/video/entrevistas/01.jpg" data-w="1800" data-h="1013"><img src="img/video/entrevistas/t/01.jpg" alt="Entrevistado con gafas en un sillón, explicando con las manos" loading="lazy"></a></li>
+      <li><a href="img/video/entrevistas/02.jpg" data-w="1800" data-h="1013"><img src="img/video/entrevistas/t/02.jpg" alt="Entrevistado con buzo oscuro riendo en un sillón" loading="lazy"></a></li>
+      <li><a href="img/video/entrevistas/03.jpg" data-w="1800" data-h="1013"><img src="img/video/entrevistas/t/03.jpg" alt="El mismo entrevistado sonríe con las manos juntas" loading="lazy"></a></li>
+    </ul>
+  </article>
+</div>
+
+<!-- FOTO AMPLIADA -->
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-labelledby="pv-title" hidden>
+  <a class="pv-x caps" href="#trabajo">× <span data-l="es">Cerrar</span><span data-l="en">Close</span></a>
+  <div class="pv-in">
+    <div class="pv-head">
+      <p class="pv-kicker"></p>
+      <h2 id="pv-title" class="pv-title" tabindex="-1"></h2>
+      <p class="pv-line caps"></p>
+    </div>
+    <div class="pv-wall"></div>
+    <div class="pv-frames"></div>
+    <div class="pv-text">
+      <div class="pv-body"></div>
+      <div class="pv-foot caps">
+        <a class="pv-close" href="#trabajo">× <span data-l="es">Cerrar</span><span data-l="en">Close</span></a>
+        <a class="pv-nextproj" href="#"></a>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="pv-zoom" hidden><img alt=""></button>
+</div>
+
+<div class="fade" aria-hidden="true"></div>
+
+<!-- DIAL DE NAVEGACIÓN -->
+<nav class="dial caps" aria-label="Secciones">
+  <svg class="face" viewBox="0 0 420 178" aria-hidden="true"></svg>
+  <ul>
+    <li style="--a:-64deg"><a href="#trabajo"><span data-l="es">Trabajo</span><span data-l="en">Work</span></a></li>
+    <li style="--a:-32deg"><a href="#musicos"><span data-l="es">Músicos</span><span data-l="en">Musicians</span></a></li>
+    <li style="--a:0deg"><a href="#marcas"><span data-l="es">Marcas</span><span data-l="en">Brands</span></a></li>
+    <li style="--a:32deg"><a href="#sobre-mi"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a></li>
+    <li style="--a:64deg"><a href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a></li>
+  </ul>
+  <span class="needle" aria-hidden="true"></span>
+  <span class="pivot" aria-hidden="true"></span>
+</nav>
+
+<a class="badge" href="#contacto" aria-label="Contacto / Contact">
+  <svg viewBox="0 0 112 112" aria-hidden="true">
+    <defs><path id="circ" d="M56,56 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
+    <text><textPath href="#circ" textLength="268" lengthAdjust="spacing">UN VIOLÍN GRANDE · PRODUCTIONS ·</textPath></text>
+  </svg>
+  <img src="brand/simbolo-color.svg" alt="">
+</a>
+
+<script>
+(() => {
+  const html = document.documentElement;
+  html.classList.remove('no-js'); html.classList.add('js');
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const reduceMQ = matchMedia('(prefers-reduced-motion: reduce)');
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+
+  /* ---------- Proyectos (se leen de los artículos .proj) ---------- */
+  const projects = {};
+  $$('.proj').forEach((el, i) => {
+    const t = (sel, l) => { const box = $(sel, el); if (!box) return ''; const n = $('[data-l="' + l + '"]', box); return (n || box).textContent.trim(); };
+    projects[el.dataset.id] = {
+      el, i,
+      title: { es: t('h2', 'es'), en: t('h2', 'en') },
+      line: { es: t('.proj-line', 'es'), en: t('.proj-line', 'en') },
+      cats: el.dataset.cats.split(/\s+/),
+      photos: $$('.proj-photos a', el).map(a => ({ src: a.getAttribute('href'), thumb: $('img', a).getAttribute('src'), alt: $('img', a).alt, r: (+a.dataset.w) / (+a.dataset.h) })),
+      video: (v => v ? { src: v.getAttribute('href'), poster: v.dataset.poster, r: (+v.dataset.w) / (+v.dataset.h) } : null)($('.proj-video', el)),
+      kicker: $('.proj-kicker', el) ? $('.proj-kicker', el).innerHTML : '',
+      concept: $('.proj-concept', el) ? $('.proj-concept', el).innerHTML : ''
+    };
+  });
+  Object.values(projects).forEach(p => { p.large = p.video ? p.video.poster : p.photos[0].src; p.ratio = p.photos[0].r; p.alt = p.photos[0].alt; });
+  /* el orden de "Siguiente" sigue el orden del carrusel */
+  const projIds = $$('.ring .card').map(c => c.dataset.project).filter(id => projects[id]);
+  Object.keys(projects).forEach(id => { if (!projIds.includes(id)) projIds.push(id); });
+  projIds.forEach((id, i) => { projects[id].i = i; });
+
+  /* ---------- Carrusel curvo ---------- */
+  const CURVE = -1;                 // 1 = curva cóncava (hacia ti), -1 = convexa (tambor)
+  const view = $('#trabajo'), stage = $('.stage'), ring = $('.ring');
+  const allCards = $$('.card', ring);
+  allCards.forEach(c => { const a = $('a', c); a.tabIndex = -1; a.draggable = false; });
+  let cards = allCards.slice(), n = cards.length;
+  let pos = 0, target = 0, current = -1, raf = 0, dragging = false;
+  let cardW = 300, R = 900, step = .4;
+  let lang = 'es';
+  const titleEl = $('.now-title'), titleSpan = $('.now-title span');
+  const lineEl = $('.now-line'), countEl = $('.count'), live = $('#live'), openBtn = $('.open-btn'), hint = $('.hint');
+
+  function measure() {
+    const w = innerWidth;
+    cardW = cards[0] ? cards[0].offsetWidth : 300;
+    const gap = cardW * (w < 700 ? .1 : .16);
+    R = Math.max(w * (w < 700 ? 1.1 : .6), cardW * 2.2);
+    step = (cardW + gap) / R;
+    stage.style.perspective = Math.round(R * 2.4) + 'px';
+  }
+  const wrap = d => { d = ((d % n) + n) % n; return d > n / 2 ? d - n : d; };
+  const mod = i => ((i % n) + n) % n;
+
+  function render() {
+    const maxT = Math.min(1.35, step * (n / 2 - .5));
+    for (let i = 0; i < n; i++) {
+      const c = cards[i], d = wrap(i - pos), t = d * step, at = Math.abs(t);
+      if (at > maxT + step) { c.style.visibility = 'hidden'; continue; }
+      c.style.visibility = '';
+      const x = R * Math.sin(t), z = CURVE * R * (1 - Math.cos(t));
+      const fade = Math.max(0, Math.min(1, (maxT + step * .95 - at) / (step * .9)));
+      c.style.transform = 'translate3d(' + x.toFixed(1) + 'px,0,' + z.toFixed(1) + 'px) rotateY(' + (-CURVE * t * 57.2958).toFixed(2) + 'deg)';
+      c.style.opacity = fade.toFixed(3);
+      c.style.setProperty('--far', Math.min(1, Math.abs(d) * 1.4).toFixed(3));
+      c.classList.toggle('is-current', i === mod(Math.round(pos)));
+    }
+    const ci = mod(Math.round(pos));
+    if (ci !== current) { current = ci; onCurrent(); }
+  }
+
+  let swapT;
+  function swapTitle(text, now) {
+    if (titleSpan.textContent === text) { titleEl.classList.remove('swap'); return; }
+    clearTimeout(swapT);
+    if (now || reduceMQ.matches) { titleSpan.textContent = text; titleEl.classList.remove('swap'); return; }
+    titleEl.classList.add('swap');
+    swapT = setTimeout(() => { titleSpan.textContent = text; titleEl.classList.remove('swap'); }, 170);
+  }
+  function onCurrent(now) {
+    const c = cards[current]; if (!c) return;
+    const p = projects[c.dataset.project];
+    swapTitle(p.title[lang], now);
+    lineEl.textContent = p.line[lang];
+    countEl.textContent = String(current + 1).padStart(2, '0') + ' / ' + String(n).padStart(2, '0');
+    openBtn.dataset.target = c.dataset.project;
+    if (settled) preload(c.dataset.project);
+    live.textContent = p.title[lang] + ' — ' + (current + 1) + ' / ' + n;
+    syncVideos();
+  }
+
+  /* ---------- Loops de video en las tarjetas ----------
+     Solo suenan (en silencio) las tarjetas cercanas al centro; las demás quedan en pausa. */
+  const saveData = !!(navigator.connection && navigator.connection.saveData);
+  function cardVideo(c, make) {
+    let v = $('video', c);
+    if (!v && make) {
+      v = document.createElement('video');
+      v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto';
+      v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true');
+      v.addEventListener('playing', () => v.classList.add('on'));
+      v.src = c.dataset.video;
+      $('a', c).insertBefore(v, $('.card-name', c));
+    }
+    return v;
+  }
+  let settled = false;
+  const phoneMQ = matchMedia('(max-width:700px)');
+  function syncVideos() {
+    const on = settled && !pvProj && activeView === 'trabajo' && !reduceMQ.matches && !saveData && !document.hidden;
+    const reach = phoneMQ.matches ? 1 : 2;
+    allCards.forEach(c => {
+      if (!c.dataset.video) return;
+      const i = cards.indexOf(c), near = on && i >= 0 && current >= 0 && Math.abs(wrap(i - current)) <= reach;
+      const v = cardVideo(c, near);
+      if (!v) return;
+      if (near) { if (v.paused) { const pr = v.play(); if (pr) pr.catch(() => {}); } }
+      else if (!v.paused) v.pause();
+    });
+  }
+  document.addEventListener('visibilitychange', () => syncVideos());
+
+  function tick() {
+    const k = reduceMQ.matches ? 1 : .12;
+    pos += (target - pos) * k;
+    if (Math.abs(target - pos) < .0004) pos = target;
+    render();
+    if (!settled && Math.abs(target - pos) < .02) { settled = true; syncVideos(); if (cards[current]) preload(cards[current].dataset.project); }
+    raf = (pos !== target || dragging) ? requestAnimationFrame(tick) : 0;
+  }
+  const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
+  const goTo = t => { target = t; kick(); };
+  const nearest = i => Math.round(target) + wrap(i - Math.round(target));
+  let hinted = false;
+  const used = () => { if (!hinted) { hinted = true; hint && hint.classList.add('gone'); } };
+
+  let snapT;
+  view.addEventListener('wheel', e => {
+    if (pvProj) return;
+    e.preventDefault(); used();
+    let dv = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    if (e.deltaMode === 1) dv *= 16;
+    target += dv / 420;
+    clearTimeout(snapT);
+    snapT = setTimeout(() => goTo(Math.round(target)), 140);
+    kick();
+  }, { passive: false });
+
+  let sx = 0, st = 0, moved = 0, lastX = 0, lastT = 0, vx = 0, downCard = null;
+  stage.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    dragging = true; moved = 0; sx = lastX = e.clientX; lastT = performance.now(); st = target; vx = 0;
+    downCard = e.target.closest('.card');
+    try { stage.setPointerCapture(e.pointerId); } catch (err) {}
+    kick();
+  });
+  stage.addEventListener('pointermove', e => {
+    if (!dragging) return;
+    const dx = e.clientX - sx;
+    moved = Math.max(moved, Math.abs(dx));
+    if (moved > 6) { stage.classList.add('dragging'); used(); }
+    target = st - dx / (cardW * 1.16);
+    const now = performance.now(), dt = now - lastT;
+    if (dt > 0) { vx = .8 * vx + .2 * ((e.clientX - lastX) / dt); lastX = e.clientX; lastT = now; }
+  });
+  function endDrag() {
+    if (!dragging) return;
+    dragging = false; stage.classList.remove('dragging');
+    if (moved < 6) {
+      if (downCard) {
+        const i = cards.indexOf(downCard);
+        if (i === current) openProject(downCard.dataset.project, downCard);
+        else goTo(nearest(i));
+      }
+    } else {
+      goTo(Math.round(target - vx * 160 / (cardW * 1.16)));
+    }
+    kick();
+  }
+  stage.addEventListener('pointerup', endDrag);
+  stage.addEventListener('pointercancel', endDrag);
+  stage.addEventListener('click', e => e.preventDefault());
+  stage.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { used(); goTo(Math.round(target) + 1); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft') { used(); goTo(Math.round(target) - 1); e.preventDefault(); }
+    else if (e.key === 'Enter' || e.key === ' ') { openProject(cards[current].dataset.project); e.preventDefault(); }
+  });
+  openBtn.addEventListener('click', () => openProject(openBtn.dataset.target));
+
+  /* ---------- Filtros ---------- */
+  const filterBtns = $$('.filters button');
+  filterBtns.forEach(b => {
+    const f = b.dataset.f;
+    const count = Object.values(projects).filter(p => f === 'todo' || p.cats.includes(f)).length;
+    $('sup', b).textContent = count;
+    if (!count) b.parentElement.hidden = true;
+    b.addEventListener('click', () => applyFilter(f));
+  });
+  function applyFilter(f, quiet) {
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === f)));
+    const prev = cards[current];
+    const keep = allCards.filter(c => f === 'todo' || projects[c.dataset.project].cats.includes(f));
+    allCards.forEach(c => { c.hidden = !keep.includes(c); });
+    cards = keep; n = cards.length;
+    const idx = Math.max(0, cards.indexOf(prev));
+    pos = target = idx; current = -1;
+    measure(); render(); kick();
+    if (!quiet && !reduceMQ.matches && stage.animate) stage.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.22,.61,.36,1)' });
+  }
+  $$('[data-filter]').forEach(a => a.addEventListener('click', () => applyFilter(a.dataset.filter, true)));
+
+  /* ---------- Dial ---------- */
+  const face = $('.face');
+  (function drawFace() {
+    const cx = 210, cy = 164, ns = 'http://www.w3.org/2000/svg';
+    for (let a = -88; a <= 88; a += 4) {
+      const major = a % 32 === 0 && Math.abs(a) <= 64;
+      const r1 = major ? 110 : 115, r2 = major ? 126 : 121, rad = a * Math.PI / 180;
+      const l = document.createElementNS(ns, 'line');
+      l.setAttribute('x1', (cx + r1 * Math.sin(rad)).toFixed(2)); l.setAttribute('y1', (cy - r1 * Math.cos(rad)).toFixed(2));
+      l.setAttribute('x2', (cx + r2 * Math.sin(rad)).toFixed(2)); l.setAttribute('y2', (cy - r2 * Math.cos(rad)).toFixed(2));
+      if (major) l.setAttribute('class', 'major');
+      face.appendChild(l);
+    }
+  })();
+  const dial = $('.dial'), needle = $('.needle'), dialLinks = $$('.dial a');
+  const angleOf = a => a ? getComputedStyle(a.parentElement).getPropertyValue('--a').trim() : '-64deg';
+  const setNeedle = v => needle.style.setProperty('--needle', v);
+  let activeLink = null;
+  dialLinks.forEach(a => {
+    a.addEventListener('mouseenter', () => setNeedle(angleOf(a)));
+    a.addEventListener('focus', () => setNeedle(angleOf(a)));
+    a.addEventListener('blur', () => setNeedle(angleOf(activeLink)));
+  });
+  dial.addEventListener('mouseleave', () => setNeedle(angleOf(activeLink)));
+
+  /* ---------- Vistas y fichas ---------- */
+  const views = $$('.view'), VIEW_IDS = views.map(v => v.id);
+  let activeView = null;
+  function showView(id, focus) {
+    views.forEach(v => { const on = v.id === id; v.classList.toggle('is-active', on); v.setAttribute('aria-hidden', String(!on)); });
+    activeLink = null;
+    dialLinks.forEach(a => {
+      const on = a.getAttribute('href') === '#' + id;
+      if (on) { a.setAttribute('aria-current', 'page'); activeLink = a; } else a.removeAttribute('aria-current');
+    });
+    setNeedle(angleOf(activeLink));
+    html.dataset.view = id;
+    if (id === 'trabajo') { measure(); render(); kick(); }
+    if (activeView !== id) {
+      const v = $('#' + id); if (v.classList.contains('view-page')) v.scrollTop = 0;
+      if (focus && activeView) { const h = $('[data-focus]', v); h && h.focus({ preventScroll: true }); }
+    }
+    activeView = id;
+    markScrolled();
+    syncVideos();
+  }
+  function openProject(id, card) { if (!projects[id]) return; pendingCard = card || cards[current] || null; location.hash = 'p-' + id; }
+  /* ---------- Proyecto abierto: todas las fotos en la pared ---------- */
+  const pv = $('#pv'), pvWall = $('.pv-wall', pv), pvFrames = $('.pv-frames', pv), pvZoom = $('.pv-zoom', pv), pvZoomImg = $('img', pvZoom);
+  const pvKicker = $('.pv-kicker', pv), pvTitle = $('.pv-title', pv), pvLine = $('.pv-line', pv), pvBody = $('.pv-body', pv), pvNext = $('.pv-nextproj', pv);
+  const mobileMQ = matchMedia('(max-width:900px)');
+  let pvProj = null, pvTimer = 0, pendingCard = null, pvWorks = [], zoomK = -1, pvAnchor = null, pvReel = null;
+  const preloaded = {};
+  function preload(id) { const p = projects[id]; if (p && !preloaded[id]) { const im = new Image(); im.src = p.large; preloaded[id] = im; } }
+
+  /* Acomodo: prueba órdenes y cortes de fila, y se queda con el que muestra
+     las fotos más grandes sin que ninguna quede diminuta. La portada va primero. */
+  function perms(a) { if (a.length < 2) return [a]; const o = []; a.forEach((x, i) => perms(a.slice(0, i).concat(a.slice(i + 1))).forEach(p => o.push([x].concat(p)))); return o; }
+  function packRows(seq, W, H, g) {
+    const n = seq.length; let best = null;
+    for (let m = 0; m < 1 << (n - 1); m++) {
+      const rows = [[seq[0]]];
+      for (let i = 1; i < n; i++) { if (m & (1 << (i - 1))) rows.push([]); rows[rows.length - 1].push(seq[i]); }
+      const k = rows.length, avail = H - g * (k - 1);
+      if (k > 4 || avail <= 0) continue;
+      let hs = rows.map(r => (W - g * (r.length - 1)) / r.reduce((t, it) => t + it.r, 0));
+      if (hs.some(h => h <= 0)) continue;
+      const s = Math.min(1, avail / hs.reduce((t, h) => t + h, 0));
+      hs = hs.map(h => h * s);
+      let area = 0; rows.forEach((r, i) => r.forEach(it => { area += hs[i] * hs[i] * it.r; }));
+      const score = area * Math.sqrt(Math.min(...hs) / Math.max(...hs));
+      if (!best || score > best.score + 1e-6) best = { rows, hs, area, score };
+    }
+    return best;
+  }
+  function placeRows(L, x0, y0, W, g) {
+    const boxes = []; let y = y0, bw = 0;
+    const widths = L.rows.map((r, i) => r.reduce((t, it) => t + it.r * L.hs[i], 0) + g * (r.length - 1));
+    const Wb = W == null ? Math.max(...widths) : W;
+    L.rows.forEach((r, i) => {
+      const h = L.hs[i]; let x = x0 + (Wb - widths[i]) / 2;
+      r.forEach(it => { const w = it.r * h; boxes.push({ k: it.k, x, y, w, h }); x += w + g; });
+      y += h + g; bw = Math.max(bw, widths[i]);
+    });
+    return { boxes, w: bw, h: y - y0 - g };
+  }
+  function wallDesktop(items, W, H, g) {
+    const cover = items[0], rest = items.slice(1), orders = perms(rest);
+    let best = null;
+    orders.forEach(o => { const L = packRows([cover].concat(o), W, H, g); if (L && (!best || L.score > best.score + 1e-6)) best = { L, score: L.score }; });
+    if (rest.length >= 2) {
+      const hc = Math.min(H, W * .5 / cover.r), wc = hc * cover.r, Wr = W - wc - g;
+      if (Wr > 140) orders.forEach(o => {
+        const L = packRows(o, Wr, hc, g); if (!L) return;
+        const lo = Math.min(...L.hs), hi = Math.max(...L.hs);
+        const score = (wc * hc + L.area) * Math.sqrt(lo / hi) * Math.pow(lo / hc, .3);
+        if (score > best.score + 1e-6) best = { L, score, hc, wc };
+      });
+    }
+    if (!best.hc) { const P = placeRows(best.L, 0, 0, W, g), dy = (H - P.h) / 2; P.boxes.forEach(b => { b.y += dy; }); return P; }
+    const R = placeRows(best.L, 0, 0, null, g), total = best.wc + g + R.w, x0 = (W - total) / 2;
+    const boxes = [{ k: cover.k, x: x0, y: (H - best.hc) / 2, w: best.wc, h: best.hc }];
+    R.boxes.forEach(b => boxes.push({ k: b.k, x: b.x + x0 + best.wc + g, y: b.y + (H - R.h) / 2, w: b.w, h: b.h }));
+    return { boxes, w: total, h: H };
+  }
+  function wallMobile(items, W, g) {
+    const rows = [[items[0]]], pool = items.slice(1);
+    while (pool.length) {
+      const a = pool.shift();
+      if (a.r < 1) { const j = pool.findIndex(b => b.r < 1); if (j >= 0) { rows.push([a, pool.splice(j, 1)[0]]); continue; } }
+      rows.push([a]);
+    }
+    const cap = innerHeight * .7;
+    const hs = rows.map(r => Math.min(cap, (W - g * (r.length - 1)) / r.reduce((t, it) => t + it.r, 0)));
+    return placeRows({ rows, hs }, 0, 0, W, g);
+  }
+  const gapFor = W => Math.round(Math.max(24, Math.min(52, W * .045)));
+  function setBoxes(L, dy) { L.boxes.forEach(b => Object.assign(pvWorks[b.k].style, { left: b.x.toFixed(1) + 'px', top: (b.y - dy).toFixed(1) + 'px', width: b.w.toFixed(1) + 'px', height: b.h.toFixed(1) + 'px' })); }
+  function layoutWall() {
+    if (!pvProj) return;
+    const p = projects[pvProj], mob = mobileMQ.matches;
+    const items = p.photos.map((ph, k) => ({ k, r: ph.r }));
+    if (p.video) {
+      /* video arriba; los frames en galería debajo, a todo el ancho */
+      const W = pvWall.clientWidth, capH = mob ? innerHeight * .6 : Math.max(240, innerHeight - 290);
+      const h = Math.min(W / p.video.r, capH), w = h * p.video.r;
+      Object.assign(pvAnchor.style, { width: w.toFixed(1) + 'px', height: h.toFixed(1) + 'px' });
+      pvWall.style.height = Math.ceil(h) + 'px';
+      if (!pvWorks.length) { pvFrames.style.height = '0px'; return; }
+      const Wf = pvFrames.clientWidth, g = mob ? 10 : gapFor(Wf);
+      const L = mob ? wallMobile(items, Wf, g) : wallDesktop(items, Wf, Math.round(innerHeight * .8), g);
+      const y0 = Math.min(...L.boxes.map(b => b.y)), y1 = Math.max(...L.boxes.map(b => b.y + b.h));
+      setBoxes(L, y0);
+      pvFrames.style.height = Math.ceil(y1 - y0) + 'px';
+      return;
+    }
+    if (!pvWorks.length) return;
+    const W = pvWall.clientWidth, g = mob ? 10 : gapFor(W);
+    const L = mob ? wallMobile(items, W, g) : wallDesktop(items, W, pvWall.clientHeight, g);
+    setBoxes(L, 0);
+    pvWall.style.height = mob ? Math.ceil(L.h) + 'px' : '';
+  }
+  function buildWall(p) {
+    pvWall.innerHTML = ''; pvFrames.innerHTML = ''; pvReel = null;
+    pvWall.style.height = ''; pvFrames.style.height = '';
+    pv.classList.toggle('pv-vid', !!p.video);
+    const holder = p.video ? pvFrames : pvWall;
+    if (p.video) {
+      const box = document.createElement('div'), v = document.createElement('video');
+      box.className = 'pv-reel';
+      v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.disablePictureInPicture = true;
+      v.setAttribute('muted', ''); v.setAttribute('playsinline', '');
+      v.poster = p.video.poster;
+      if (reduceMQ.matches) v.controls = true; else v.autoplay = true;
+      v.src = p.video.src;
+      box.appendChild(v); pvWall.appendChild(box);
+      pvReel = v; pvAnchor = box;
+    }
+    pvWorks = p.photos.map((ph, k) => {
+      const b = document.createElement('button'), im = document.createElement('img');
+      b.type = 'button'; b.className = 'pv-work';
+      im.alt = ph.alt; im.decoding = 'async';
+      im.onload = () => im.classList.add('ok'); im.onerror = im.onload;
+      im.src = ph.src; if (im.complete) im.classList.add('ok');
+      b.appendChild(im);
+      b.addEventListener('click', () => zoomIn(k));
+      holder.appendChild(b);
+      return b;
+    });
+    if (!p.video) pvAnchor = pvWorks[0];
+    pv.classList.toggle('pv-single', pvWorks.length < 2);
+  }
+  /* fotograma actual de un video, para que el vuelo entre carrusel y proyecto no salte */
+  function frameOf(v, fallback) {
+    try {
+      if (!v || v.readyState < 2 || !v.videoWidth) return fallback;
+      const cv = document.createElement('canvas'); cv.width = v.videoWidth; cv.height = v.videoHeight;
+      cv.getContext('2d').drawImage(v, 0, 0, cv.width, cv.height);
+      return cv.toDataURL('image/jpeg', .85);
+    } catch (e) { return fallback; }
+  }
+  function cardComposite(v, id, fallback) {
+    try {
+      const po = preloaded[id];
+      if (!v || v.readyState < 2 || !v.videoWidth || !po || !po.complete || !po.naturalWidth) return fallback;
+      const W = po.naturalWidth, H = po.naturalHeight, cv = document.createElement('canvas');
+      cv.width = W; cv.height = H;
+      const g = cv.getContext('2d'), cw = H * v.videoWidth / v.videoHeight;
+      const ox = (parseFloat(getComputedStyle(v).objectPosition) || 50) / 100;
+      g.drawImage(po, 0, 0, W, H);
+      g.drawImage(v, (W - cw) * ox, 0, cw, H);
+      return cv.toDataURL('image/jpeg', .85);
+    } catch (e) { return fallback; }
+  }
+  /* Despliegue: las demás fotos salen de detrás de la portada hacia su lugar en la pared */
+  function unfold(delay) {
+    if (reduceMQ.matches || !pvAnchor) return;
+    const vid = !!pvReel, c = pvAnchor.getBoundingClientRect(), cx = c.left + c.width / 2, cy = c.top + c.height / 2;
+    pvAnchor.style.zIndex = '2';
+    pvWorks.forEach((w, k) => {
+      if (w === pvAnchor) return;
+      let from;
+      if (vid) from = 'translateY(56px) scale(.97)';
+      else { const r = w.getBoundingClientRect(); from = 'translate(' + (cx - (r.left + r.width / 2)).toFixed(1) + 'px,' + (cy - (r.top + r.height / 2)).toFixed(1) + 'px) scale(.4)'; }
+      w.animate([{ transform: from, opacity: 0 }, { transform: 'none', opacity: 1 }],
+        { duration: 900, delay: delay + k * 75, easing: 'cubic-bezier(.2,.75,.15,1)', fill: 'backwards' });
+    });
+  }
+  function pvText() {
+    if (!pvProj) return;
+    const p = projects[pvProj], nx = projects[projIds[(p.i + 1) % projIds.length]];
+    pvTitle.textContent = p.title[lang];
+    pvLine.textContent = p.line[lang];
+    pvNext.textContent = (lang === 'es' ? 'Siguiente: ' : 'Next: ') + nx.title[lang] + ' →';
+    pvNext.setAttribute('href', '#' + nx.el.id);
+    pvWorks.forEach((w, k) => w.setAttribute('aria-label', (lang === 'es' ? 'Ver más grande: ' : 'View larger: ') + p.photos[k].alt));
+    pvZoom.setAttribute('aria-label', lang === 'es' ? 'Volver a la galería' : 'Back to the gallery');
+  }
+  function ghostMove(src, from, to, done, op, hold) {
+    const g = document.createElement('div'), gi = document.createElement('img');
+    g.className = 'pv-ghost'; gi.src = src; gi.alt = ''; g.appendChild(gi);
+    if (op) gi.style.objectPosition = op;
+    const box = r => ({ left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' });
+    Object.assign(g.style, box(from));
+    document.body.appendChild(g);
+    const a = g.animate([box(from), box(to)], { duration: 640, easing: 'cubic-bezier(.22,.61,.36,1)', fill: 'forwards' });
+    a.onfinish = () => { done && done(); (hold || Promise.resolve()).then(() => requestAnimationFrame(() => g.remove())); };
+    return a;
+  }
+  /* Acercarse a una foto: clic para verla grande, clic de nuevo para volver */
+  function zoomRect(r) {
+    const small = innerWidth < 700, M = small ? 12 : 56, T = small ? 64 : 84, B = small ? 16 : 36;
+    const vw = innerWidth - 2 * M, vh = innerHeight - T - B;
+    let w = vw, h = w / r; if (h > vh) { h = vh; w = h * r; }
+    return { left: (innerWidth - w) / 2, top: T + (vh - h) / 2, width: w, height: h };
+  }
+  function placeZoom() {
+    if (zoomK < 0) return;
+    const z = zoomRect(projects[pvProj].photos[zoomK].r);
+    Object.assign(pvZoomImg.style, { left: z.left + 'px', top: z.top + 'px', width: z.width + 'px', height: z.height + 'px' });
+    return z;
+  }
+  function flipFrom(r, z) { return 'translate(' + (r.left - z.left).toFixed(1) + 'px,' + (r.top - z.top).toFixed(1) + 'px) scale(' + (r.width / z.width).toFixed(4) + ')'; }
+  function zoomIn(k) {
+    if (!pvProj) return;
+    const ph = projects[pvProj].photos[k], w = pvWorks[k];
+    zoomK = k;
+    pvZoomImg.src = ph.src; pvZoomImg.alt = ph.alt;
+    pvZoom.hidden = false;
+    const z = placeZoom();
+    if (!reduceMQ.matches) {
+      const r = w.getBoundingClientRect();
+      pvZoomImg.style.transformOrigin = '0 0';
+      pvZoomImg.animate([{ transform: flipFrom(r, z) }, { transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.22,.61,.36,1)' });
+    }
+    w.style.visibility = 'hidden';
+    requestAnimationFrame(() => pvZoom.classList.add('is-on'));
+    pvZoom.focus({ preventScroll: true });
+  }
+  function zoomOut(instant) {
+    if (zoomK < 0) return;
+    const k = zoomK, w = pvWorks[k]; zoomK = -1;
+    const end = () => { pvZoom.hidden = true; if (w) { w.style.visibility = ''; if (!instant) w.focus({ preventScroll: true }); } };
+    pvZoom.classList.remove('is-on');
+    if (instant || reduceMQ.matches || !w) { end(); return; }
+    const r = w.getBoundingClientRect(), z = pvZoomImg.getBoundingClientRect();
+    const a = pvZoomImg.animate([{ transform: 'none' }, { transform: flipFrom(r, z) }], { duration: 480, easing: 'cubic-bezier(.22,.61,.36,1)', fill: 'forwards' });
+    a.onfinish = () => { end(); a.cancel(); };
+  }
+  pvZoom.addEventListener('click', () => zoomOut());
+
+  function openPhoto(id) {
+    const p = projects[id], first = !pvProj;
+    zoomOut(true);
+    pvProj = id;
+    pvKicker.innerHTML = p.kicker;
+    pvBody.innerHTML = p.concept || '';
+    buildWall(p);
+    pvText();
+    document.title = p.title[lang] + ' · Un violín grande';
+    pv.scrollTop = 0;
+    if (!cards.some(c => c.dataset.project === id)) applyFilter('todo', true);
+    const card = pendingCard && pendingCard.dataset.project === id ? pendingCard : null;
+    pendingCard = null;
+    if (cards[current] && cards[current].dataset.project !== id) {
+      const i = cards.findIndex(c => c.dataset.project === id);
+      pos = target = nearest(i); render();
+    }
+    if (!first) { layoutWall(); unfold(60); if (pvReel && !reduceMQ.matches) { const pr = pvReel.play(); if (pr) pr.catch(() => {}); } return; }
+    clearTimeout(pvTimer);
+    pv.hidden = false;
+    html.classList.add('pv-open');
+    pv.style.transition = 'none'; pv.classList.add('is-open'); pv.style.opacity = '0';
+    layoutWall();
+    const cimg = card && $('img', card), r0 = cimg && cimg.getBoundingClientRect();
+    const cover = pvAnchor, r1 = cover.getBoundingClientRect();
+    pv.style.opacity = ''; pv.style.transition = '';
+    pv.classList.remove('is-open'); void pv.offsetWidth;
+    const cvid = card && $('video', card), cvOn = cvid && cvid.classList.contains('on');
+    if (pvReel && cvOn) {
+      /* el video grande arranca donde iba el de la tarjeta */
+      const t0 = cvid.currentTime + .64, seek = () => { try { pvReel.currentTime = t0 % (pvReel.duration || 1e9); } catch (e) {} };
+      if (pvReel.readyState >= 1) seek(); else pvReel.addEventListener('loadedmetadata', seek, { once: true });
+    }
+    if (cimg && r0.width && !reduceMQ.matches) {
+      cover.style.visibility = 'hidden';
+      let src = preloaded[id] && preloaded[id].complete ? p.large : (cimg.currentSrc || cimg.src), hold;
+      if (pvReel) {
+        src = cvOn ? cardComposite(cvid, id, src) : src;
+        const reel = pvReel;
+        hold = new Promise(res => { if (reel.readyState >= 3) return res(); reel.addEventListener('playing', res, { once: true }); setTimeout(res, 1600); });
+      }
+      ghostMove(src, r0, r1, () => { cover.style.visibility = ''; }, pvReel ? getComputedStyle(cimg).objectPosition : '', hold);
+      unfold(420);
+    } else unfold(120);
+    if (pvReel && !reduceMQ.matches) { const pr = pvReel.play(); if (pr) pr.catch(() => {}); }
+    requestAnimationFrame(() => pv.classList.add('is-open'));
+    setTimeout(() => pvTitle.focus({ preventScroll: true }), 80);
+    syncVideos();
+  }
+  function closePhoto() {
+    if (!pvProj) return;
+    zoomOut(true);
+    const id = pvProj; pvProj = null;
+    const card = cards[current], cimg = card && card.dataset.project === id && $('img', card), cover = pvAnchor, reel = pvReel;
+    const cvid = cimg && $('video', card);
+    if (reel && cvid && reel.readyState >= 1) { try { cvid.currentTime = (reel.currentTime + .64) % (cvid.duration || 1e9); } catch (e) {} }
+    if (cimg && cover && !reduceMQ.matches && activeView === 'trabajo') {
+      const r0 = cover.getBoundingClientRect(), r1 = cimg.getBoundingClientRect();
+      if (r0.width && r1.width && r0.bottom > 0 && r0.top < innerHeight) {
+        cover.style.visibility = 'hidden';
+        const src = reel ? frameOf(reel, projects[id].large) : projects[id].large;
+        ghostMove(src, r0, r1, () => { cover.style.visibility = ''; }, reel ? getComputedStyle(cimg).objectPosition : '');
+      }
+    }
+    if (reel) reel.pause();
+    document.title = TITLES[lang];
+    pv.classList.remove('is-open');
+    html.classList.remove('pv-open');
+    pvTimer = setTimeout(() => {
+      if (pvProj) return;
+      pv.hidden = true;
+      if (reel) { reel.removeAttribute('src'); reel.load(); }
+    }, 480);
+    setTimeout(() => stage.focus({ preventScroll: true }), 60);
+    syncVideos();
+  }
+  pv.addEventListener('keydown', e => {
+    if (zoomK >= 0) { if (e.key === 'Tab') { e.preventDefault(); pvZoom.focus(); } return; }
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      const d = e.key === 'ArrowRight' ? 1 : -1, i = projects[pvProj].i, n = projIds.length;
+      location.hash = 'p-' + projIds[(i + d + n) % n];
+      e.preventDefault();
+    } else if (e.key === 'Tab') {
+      const f = $$('a[href], button', pv).filter(el => el.offsetParent !== null && el !== pvZoom);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && (document.activeElement === first || document.activeElement === pvTitle)) { last.focus(); e.preventDefault(); }
+      else if (!e.shiftKey && document.activeElement === last) { first.focus(); e.preventDefault(); }
+    }
+  });
+  function route() {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (h.startsWith('p-') && projects[h.slice(2)]) { showView('trabajo'); openPhoto(h.slice(2)); return; }
+    closePhoto();
+    showView(VIEW_IDS.includes(h) ? h : 'trabajo', true);
+  }
+  addEventListener('hashchange', route);
+  const markScrolled = () => { const v = activeView && document.getElementById(activeView); html.classList.toggle('scrolled', !!(v && v.scrollTop > 8)); };
+  $$('.view-page').forEach(v => v.addEventListener('scroll', markScrolled, { passive: true }));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && zoomK >= 0) { zoomOut(); return; }
+    if (e.key === 'Escape' && pvProj) { location.hash = 'trabajo'; return; }
+    if (activeView === 'trabajo' && !pvProj && e.target !== stage && !pv.contains(e.target) && !e.target.closest('input,textarea,select,.dial') && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
+      used(); goTo(Math.round(target) + (e.key === 'ArrowRight' ? 1 : -1)); e.preventDefault();
+    }
+  });
+  addEventListener('resize', () => { measure(); render(); layoutWall(); placeZoom(); });
+
+  /* ---------- Idioma ---------- */
+  const TITLES = {
+    es: 'Un violín grande · Sebastián Páez — Fotografía y video en Bogotá',
+    en: 'Un violín grande · Sebastián Páez — Photography and film in Bogotá'
+  };
+  function setLang(l) {
+    lang = l === 'en' ? 'en' : 'es';
+    html.lang = lang; document.title = pvProj ? projects[pvProj].title[lang] + ' · Un violín grande' : TITLES[lang];
+    $$('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === lang)));
+    stage.setAttribute('aria-label', lang === 'es' ? 'Trabajos · flechas izquierda y derecha para moverse, Enter para abrir' : 'Work · left and right arrows to move, Enter to open');
+    store.set('uvg-lang', lang);
+    if (current >= 0) onCurrent(true);
+    pvText();
+  }
+  $$('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
+
+  /* ---------- Copiar correo ---------- */
+  const copyBtn = $('#copy-email'), copyStatus = $('#copy-status');
+  copyBtn && copyBtn.addEventListener('click', async () => {
+    const mail = 'sebastianpaezfotografia@gmail.com';
+    try { await navigator.clipboard.writeText(mail); copyStatus.textContent = lang === 'es' ? 'Correo copiado.' : 'Email copied.'; }
+    catch (e) { copyStatus.textContent = mail; }
+  });
+
+  /* ---------- Arranque ---------- */
+  const saved = store.get('uvg-lang');
+  setLang(saved || ((navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en'));
+  measure();
+  const start = Math.max(0, allCards.findIndex(c => c.hasAttribute('data-start')));
+  target = start;
+  pos = reduceMQ.matches ? start : start - 2.6;
+  route();
+  render(); kick();
+})();
+</script>
+</body>
+</html>
